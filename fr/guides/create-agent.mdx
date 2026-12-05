@@ -127,7 +127,7 @@ L'Assistant Scalt est conversationnel. Vous pouvez affiner votre agent en plusie
 
 ## Joindre un fichier d'exemple
 
-Vous pouvez déposer un fichier d'exemple (un modèle de rapport, un export) dans la conversation pour que l'Assistant en tire des consignes. Formats acceptés : TXT, Markdown, CSV, Word (.docx) et PDF, jusqu'à 20 Mo. Le fichier ne sert que d'exemple : il n'est pas ajouté aux sources de l'agent. Un fichier qui semble contenir une clé secrète n'est pas lu. Le dépôt demande que la sûreté de l'IA soit activée : un administrateur de l'organisation doit régler Prompt-injection enforcement sur Observe ou Enforce, dans Organization settings > AI safety. En Off, le bouton de dépôt est désactivé.
+Vous pouvez déposer un fichier d'exemple (un modèle de rapport, un export) dans la conversation pour que l'Assistant en tire des consignes. Formats acceptés : TXT, Markdown, CSV, Word (.docx) et PDF, jusqu'à 20 Mo. Le fichier ne sert que d'exemple : il n'est pas ajouté aux sources de l'agent. Un fichier qui semble contenir une clé secrète, ou dont le texte est trop long, n'est pas lu. Le dépôt demande que la sûreté de l'IA soit activée : un administrateur de l'organisation doit régler Prompt-injection enforcement sur Observe ou Enforce, dans Organization settings > AI safety. En Off, le bouton de dépôt est désactivé. En Observe, le fichier est lu et une alerte est enregistrée. En Enforce, un fichier suspect n'est pas lu.
 
 ## Tester votre agent
 

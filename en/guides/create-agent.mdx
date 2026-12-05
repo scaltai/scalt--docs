@@ -127,7 +127,7 @@ Scalt Assistant is conversational. You can refine your agent through multiple ex
 
 ## Attach an example file
 
-You can drop an example file (a report template, an export) into the conversation so the Assistant can draft instructions from it. Accepted: TXT, Markdown, CSV, Word (.docx) and PDF, up to 20 MB. The file is only an example: it is not added to your agent's sources. A file that seems to contain a secret key is not read. Attaching files requires AI safety: an organization admin must set Prompt-injection enforcement to Observe or Enforce in Organization settings > AI safety. When it is Off, the attach button is disabled.
+You can drop an example file (a report template, an export) into the conversation so the Assistant can draft instructions from it. Accepted: TXT, Markdown, CSV, Word (.docx) and PDF, up to 20 MB. The file is only an example: it is not added to your agent's sources. A file that seems to contain a secret key, or whose text is too long, is not read. Attaching files requires AI safety: an organization admin must set Prompt-injection enforcement to Observe or Enforce in Organization settings > AI safety. When it is Off, the attach button is disabled. Under Observe, the file is read and an alert is recorded. Under Enforce, a file that looks suspicious is not read.
 
 ## Test your agent
 
