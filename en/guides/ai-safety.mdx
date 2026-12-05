@@ -57,6 +57,34 @@ The page also shows settings that are not available yet. Each one says what it w
 - **Actions that need approval**: "Coming soon — Holds chosen actions, such as sending an email or posting a message, until a person approves them."
 - **Data**: "Coming soon — Checks documents before the assistant can use them, and hides the secrets they contain."
 
+## Switching to Enforce
+
+When you choose **Enforce** and click **Save Changes**, a confirmation opens: "Turn on enforcement?". Its buttons are **Cancel** and **Enforce**.
+
+Under **Observe**, it shows the figures since the date it names:
+
+- what **Enforce** would have stopped in team spaces, for example: "*n* messages in team spaces would have been stopped since *date*." or "No message in team spaces would have been stopped since *date*.";
+- the messages sent while the check could not run, for example: "Up to *n* messages were sent without a safety check since *date*: the check could not run.";
+- how long the organization has been observed, for example "Observed for 6 days.";
+- when some messages went unchecked: "With enforcement on, these messages would have been stopped or held for approval."
+
+Then it lists **What changes with Enforce**:
+
+- "Images and PDFs are no longer sent to the assistant as files: only their text is."
+- "If the check can't run, the message is stopped."
+- "The figure above may include ordinary messages, not only attacks."
+- "You can switch back to Observe at any time. Changes apply from the next message, within a minute, and are recorded in the audit log."
+
+The figures cover team spaces only, but **Enforce** applies to every space of the organization.
+
+If the figures can't be loaded, the confirmation says "Couldn't load the figures." with **Try again**, and you can't confirm. If the figures changed by the time you confirm, the confirmation shows them again with "The figures changed. Review them and confirm again."
+
+From **Off**, there are no figures: "AI safety is off: messages are not being checked, so there are no figures to review. Choose Observe first to see what enforcement would stop." The list of what changes is shown, without the line about the figure.
+
+## Switching back to Observe
+
+Choose **Observe** under **Message checks** and click **Save Changes**. No confirmation opens; the page says "AI safety settings saved." The change applies from the next message, within a minute, and is recorded in the audit log. Under **Observe**, messages are still checked and recorded, and nothing is stopped.
+
 ## Limits
 
 - Checks can miss some hidden instructions, and can stop some ordinary messages. A figure can count ordinary messages, not only attacks.

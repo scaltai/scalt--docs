@@ -62,6 +62,34 @@ La page montre aussi des réglages qui ne sont pas encore disponibles. Chacun di
 - **Actions that need approval** : « Coming soon — Holds chosen actions, such as sending an email or posting a message, until a person approves them. » (*retient les actions choisies, comme envoyer un e-mail ou publier un message, jusqu'à ce qu'une personne les approuve*).
 - **Data** : « Coming soon — Checks documents before the assistant can use them, and hides the secrets they contain. » (*contrôle les documents avant que l'assistant puisse s'en servir, et masque les secrets qu'ils contiennent*).
 
+## Passer en Enforce
+
+Quand vous choisissez **Enforce** et cliquez sur **Save Changes**, une confirmation s'ouvre : « Turn on enforcement? » (*activer l'application ?*). Ses boutons sont **Cancel** (annuler) et **Enforce**.
+
+Sous **Observe**, elle montre les chiffres depuis la date qu'elle cite :
+
+- ce qu'**Enforce** aurait arrêté dans les spaces d'équipe, par exemple : « *n* messages in team spaces would have been stopped since *date*. » (*n messages des spaces d'équipe auraient été arrêtés depuis le …*) ou « No message in team spaces would have been stopped since *date*. » (*aucun message des spaces d'équipe n'aurait été arrêté depuis le …*) ;
+- les messages envoyés quand le contrôle n'a pas pu tourner, par exemple : « Up to *n* messages were sent without a safety check since *date*: the check could not run. » (*jusqu'à n messages ont été envoyés sans contrôle de sûreté depuis le … : le contrôle n'a pas pu tourner*) ;
+- depuis combien de temps l'organisation est observée, par exemple « Observed for 6 days. » (*observé depuis 6 jours*) ;
+- quand des messages n'ont pas été contrôlés : « With enforcement on, these messages would have been stopped or held for approval. » (*avec l'application, ces messages auraient été arrêtés ou retenus pour approbation*).
+
+Elle liste ensuite **What changes with Enforce** (*ce qui change avec Enforce*) :
+
+- « Images and PDFs are no longer sent to the assistant as files: only their text is. » (*les images et les PDF ne sont plus envoyés à l'assistant comme fichiers : seul leur texte l'est*)
+- « If the check can't run, the message is stopped. » (*si le contrôle ne peut pas tourner, le message est arrêté*)
+- « The figure above may include ordinary messages, not only attacks. » (*le chiffre ci-dessus peut compter des messages ordinaires, pas seulement des attaques*)
+- « You can switch back to Observe at any time. Changes apply from the next message, within a minute, and are recorded in the audit log. » (*vous pouvez revenir à Observe à tout moment. Les changements s'appliquent dès le message suivant, en une minute au plus, et sont inscrits au journal d'audit*)
+
+Les chiffres ne portent que sur les spaces d'équipe, mais **Enforce** s'applique à chaque space de l'organisation.
+
+Si les chiffres ne peuvent pas être chargés, la confirmation dit « Couldn't load the figures. » (*impossible de charger les chiffres*) avec **Try again** (réessayer), et vous ne pouvez pas confirmer. Si les chiffres ont changé au moment où vous confirmez, la confirmation les montre de nouveau avec « The figures changed. Review them and confirm again. » (*les chiffres ont changé : relisez-les et confirmez de nouveau*).
+
+Depuis **Off**, il n'y a aucun chiffre : « AI safety is off: messages are not being checked, so there are no figures to review. Choose Observe first to see what enforcement would stop. » (*la sûreté de l'IA est désactivée : les messages ne sont pas contrôlés, il n'y a donc aucun chiffre à relire. Choisissez d'abord Observe pour voir ce que l'application arrêterait.*) La liste de ce qui change s'affiche, sans la ligne sur le chiffre.
+
+## Revenir à Observe
+
+Choisissez **Observe** sous **Message checks** et cliquez sur **Save Changes**. Aucune confirmation ne s'ouvre ; la page dit « AI safety settings saved. » (*réglages de sûreté de l'IA enregistrés*). Le changement s'applique dès le message suivant, en une minute au plus, et il est inscrit au journal d'audit. Sous **Observe**, les messages restent contrôlés et enregistrés, et rien n'est arrêté.
+
 ## Limites
 
 - Les contrôles peuvent manquer certaines instructions cachées, et arrêter certains messages ordinaires. Un chiffre peut compter des messages ordinaires, pas seulement des attaques.
