@@ -85,6 +85,43 @@ From **Off**, there are no figures: "AI safety is off: messages are not being ch
 
 Choose **Observe** under **Message checks** and click **Save Changes**. No confirmation opens; the page says "AI safety settings saved." The change applies from the next message, within a minute, and is recorded in the audit log. Under **Observe**, messages are still checked and recorded, and nothing is stopped.
 
+## Activity
+
+The **Activity** tab shows what the checks did. Only organization owners and admins see it, like the rest of the page. Choose a period: **Last 7 days**, **Last 14 days** or **Last 30 days**; days are UTC days.
+
+Whenever figures are shown, this note comes with them: "Team spaces only. A message checked at more than one point is counted at each. Figures can include ordinary messages, not only attacks. The count shown when you switch to Enforce counts each message once, so it can differ."
+
+### Messages
+
+- Three counts: **Stopped**, **Would have been stopped** and **Not checked**. Under **Observe**, nothing is stopped: **Would have been stopped** is what **Enforce** would have done.
+- **Messages per day**: "Messages stopped, would have been stopped, and not checked, per day (UTC), in team spaces."
+- **Messages, by checkpoint**: where the check took place. **Message**, **Tool result**, **Assistant step**, **Action approval**, or **Other**.
+- **Not checked, by source**: what could not be checked, with **Where**, **Tool** ("—" when there is none) and **Items**.
+
+### Action approvals
+
+An action approval is a person's answer when an action waits for approval in a conversation.
+
+- Five counts: **Requests**, **Approved**, **Denied**, **Expired** and **Refused: no approver**.
+- "Approved in under 2 seconds: *p*%", over the chosen period ("—" when nothing was approved).
+- A table by day, tool and reason, with the **Median time to answer**.
+
+When many approvals of the last 7 days came very fast, an alert says: "*p*% of approvals in the last 7 days were given in under 2 seconds. Approvals this fast may mean requests are not being read." The alert always looks at the last 7 days, whatever the period shown. It does not stop anything.
+
+### Decisions
+
+**Decisions** lists each decision of the checks, newest first.
+
+- Filters: **Where**, **Check**, **Reason** and **Rule**, each with **All**.
+- Columns: **When (UTC)**, **Where**, **Result**, **Would have been** and **Reason**.
+- **Result** is what was done: **Let through**, **Stopped**, **Held back**, **Sent for approval**, **Later actions need approval**, **Approved**, **Denied** or **Expired**.
+- **Would have been** is what **Enforce** would have done, for a decision taken under **Observe**; otherwise "—".
+- **Check** is what the check found: **No issue found**, **Flagged** or **Not checked**.
+- **Reason** says why an action was held or refused: **Organization requires approval**, **Content not cleared by checks**, **Outside content and private data**, **Change after outside content**, **Too long to check**, **New tool definition**, **No approver**, **Tool not approved yet**, **Tool changed since approval**.
+- Opening a decision adds **Check**, **Rule**, **Mode** and **Size** (in characters). A decision taken without a full check is labeled **Not fully checked**.
+
+When a section holds too much activity over the period, it says "Too much activity to count over this period. Choose a shorter one." and shows no partial figure. **Decisions** is listed page by page.
+
 ## Limits
 
 - Checks can miss some hidden instructions, and can stop some ordinary messages. A figure can count ordinary messages, not only attacks.

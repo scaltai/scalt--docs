@@ -90,6 +90,45 @@ Depuis **Off**, il n'y a aucun chiffre : « AI safety is off: messages are not b
 
 Choisissez **Observe** sous **Message checks** et cliquez sur **Save Changes**. Aucune confirmation ne s'ouvre ; la page dit « AI safety settings saved. » (*réglages de sûreté de l'IA enregistrés*). Le changement s'applique dès le message suivant, en une minute au plus, et il est inscrit au journal d'audit. Sous **Observe**, les messages restent contrôlés et enregistrés, et rien n'est arrêté.
 
+## Activity (activité)
+
+L'onglet **Activity** montre ce que les contrôles ont fait. Seuls les owners et admins de l'organisation le voient, comme le reste de la page. Choisissez une période : **Last 7 days**, **Last 14 days** ou **Last 30 days** (7, 14 ou 30 derniers jours) ; les jours sont des jours UTC.
+
+Dès que des chiffres s'affichent, cette note les accompagne : « Team spaces only. A message checked at more than one point is counted at each. Figures can include ordinary messages, not only attacks. The count shown when you switch to Enforce counts each message once, so it can differ. »
+*Traduction : spaces d'équipe seulement. Un message contrôlé à plusieurs endroits est compté à chacun. Les chiffres peuvent compter des messages ordinaires, pas seulement des attaques. Le compte montré au passage en Enforce compte chaque message une fois : il peut donc différer.*
+
+### Les messages
+
+- Trois comptes : **Stopped** (arrêtés), **Would have been stopped** (auraient été arrêtés) et **Not checked** (non contrôlés). Sous **Observe**, rien n'est arrêté : **Would have been stopped** est ce qu'**Enforce** aurait fait.
+- **Messages per day** : « Messages stopped, would have been stopped, and not checked, per day (UTC), in team spaces. » (*messages arrêtés, qui auraient été arrêtés et non contrôlés, par jour UTC, dans les spaces d'équipe*).
+- **Messages, by checkpoint** : l'endroit du contrôle. **Message**, **Tool result** (résultat d'outil), **Assistant step** (étape de l'assistant), **Action approval** (approbation d'action) ou **Other** (autre).
+- **Not checked, by source** : ce qui n'a pas pu être contrôlé, avec **Where** (où), **Tool** (outil, « — » s'il n'y en a pas) et **Items** (éléments).
+
+### Action approvals (approbations d'actions)
+
+Une approbation d'action est la réponse d'une personne quand une action attend son accord dans une conversation.
+
+- Cinq comptes : **Requests** (demandes), **Approved** (approuvées), **Denied** (refusées), **Expired** (expirées) et **Refused: no approver** (refusées faute d'approbateur).
+- « Approved in under 2 seconds: *p*% » (*approuvées en moins de 2 secondes*), sur la période choisie (« — » si rien n'a été approuvé).
+- Une table par jour, outil et raison, avec le **Median time to answer** (délai médian de réponse).
+
+Quand beaucoup d'approbations des 7 derniers jours ont été très rapides, une alerte dit : « *p*% of approvals in the last 7 days were given in under 2 seconds. Approvals this fast may mean requests are not being read. »
+*Traduction : p % des approbations des 7 derniers jours ont été données en moins de 2 secondes. Des approbations aussi rapides peuvent signifier que les demandes ne sont pas lues.* L'alerte porte toujours sur les 7 derniers jours, quelle que soit la période affichée. Elle n'arrête rien.
+
+### Decisions (décisions)
+
+**Decisions** liste chaque décision des contrôles, de la plus récente à la plus ancienne.
+
+- Filtres : **Where**, **Check**, **Reason** et **Rule**, chacun avec **All** (tout).
+- Colonnes : **When (UTC)** (quand), **Where** (où), **Result** (résultat), **Would have been** (aurait été) et **Reason** (raison).
+- **Result** dit ce qui a été fait : **Let through** (laissé passer), **Stopped** (arrêté), **Held back** (retenu), **Sent for approval** (envoyé pour approbation), **Later actions need approval** (les actions suivantes demandent une approbation), **Approved**, **Denied** ou **Expired**.
+- **Would have been** est ce qu'**Enforce** aurait fait, pour une décision prise sous **Observe** ; sinon « — ».
+- **Check** dit ce que le contrôle a trouvé : **No issue found** (aucun problème trouvé), **Flagged** (signalé) ou **Not checked** (non contrôlé).
+- **Reason** dit pourquoi une action a été retenue ou refusée : **Organization requires approval**, **Content not cleared by checks**, **Outside content and private data**, **Change after outside content**, **Too long to check**, **New tool definition**, **No approver**, **Tool not approved yet**, **Tool changed since approval**.
+- Ouvrir une décision ajoute **Check**, **Rule** (règle), **Mode** et **Size** (taille, en caractères). Une décision prise sans contrôle complet porte l'étiquette **Not fully checked** (pas entièrement contrôlé).
+
+Quand une section contient trop d'activité sur la période, elle dit « Too much activity to count over this period. Choose a shorter one. » (*trop d'activité pour compter sur cette période ; choisissez-en une plus courte*) et n'affiche aucun chiffre partiel. **Decisions** se lit page par page.
+
 ## Limites
 
 - Les contrôles peuvent manquer certaines instructions cachées, et arrêter certains messages ordinaires. Un chiffre peut compter des messages ordinaires, pas seulement des attaques.
