@@ -1,0 +1,66 @@
+---
+title: "AI safety"
+description: "How your organization checks messages for hidden instructions to the assistant."
+icon: "shield-halved"
+---
+
+## Introduction
+
+Organization owners and admins set AI safety for the whole organization. In your organization settings, open **AI safety**. The page has two tabs: **Settings** and **Activity**.
+
+The setting applies to every space: "Applies to every space of the organization."
+
+<Note>
+"Checks can miss some hidden instructions, and can stop some ordinary messages." AI safety lowers the risk that a message or a document steers the assistant; it cannot rule it out.
+</Note>
+
+## Status line
+
+At the top of **Settings**, one line says the mode in effect. It describes the mode, not a level of protection.
+
+| Mode | What the page says |
+|---|---|
+| **Off** | "Message checks are off. The always-on protections below still apply." |
+| **Observe** | "Observing: messages are checked and recorded. Nothing is stopped." |
+| **Enforce** | "Enforcing: messages that look like hidden instructions to the assistant are stopped." |
+
+Under **Observe** and **Enforce**, a second line adds: "Checks can miss some hidden instructions, and can stop some ordinary messages."
+
+## Always on
+
+The **Always on** block lists what applies whatever the mode. It has no setting.
+
+- "Outside content is marked as data: the assistant is told to ignore instructions found in documents, web pages and tool results. This lowers the risk but cannot rule it out. Under Off and Observe, images and PDFs are sent as files, without this marking."
+- "Tools marked for approval, and supervised agents, wait for a person before each call. A change applies only to conversations and runs started after it."
+- The third line says that an action no one can approve is refused, with the count of the last 30 days in team spaces, for example: "No approver, no action: in team spaces, *n* actions were refused in the last 30 days because no one could approve them." When the count can't be read, it says: "No approver, no action: an action no one can approve is refused."
+- Under these lines: "Exception: an App can be set to approve an action automatically when no one answers in time."
+
+## Message checks
+
+Under **Message checks**, choose a mode and click **Save Changes**:
+
+| Mode | What it does |
+|---|---|
+| **Off** | "Messages are not checked." |
+| **Observe** | "Messages are checked and recorded. Nothing is stopped." |
+| **Enforce** | "A message that looks like hidden instructions to the assistant is stopped." |
+
+Start with **Observe**: the **Activity** tab and the confirmation before **Enforce** then show what **Enforce** would have stopped. Switching from **Off** to **Enforce** shows no figures.
+
+Under **Enforce**, when a message is stopped, the person in the conversation sees "Stopped by your organization's safety rules", with this hint: "A message or a file in this conversation may contain hidden instructions for the assistant. Rephrase your message or remove the file. If it happens again, start a new conversation."
+
+## Coming soon
+
+The page also shows settings that are not available yet. Each one says what it will do, with no value:
+
+- Under **Message checks**: "Coming soon — Sets how strict message checks are." and "Coming soon — Sets what happens to a message too long to check."
+- **Actions that need approval**: "Coming soon — Holds chosen actions, such as sending an email or posting a message, until a person approves them."
+- **Data**: "Coming soon — Checks documents before the assistant can use them, and hides the secrets they contain."
+
+## Limits
+
+- Checks can miss some hidden instructions, and can stop some ordinary messages. A figure can count ordinary messages, not only attacks.
+- Outside content is marked as data: "This lowers the risk but cannot rule it out. Under Off and Observe, images and PDFs are sent as files, without this marking."
+- "Exception: an App can be set to approve an action automatically when no one answers in time."
+- A change to which tools need approval applies only to conversations and runs started after it.
+- The counts on the page and in **Activity** cover team spaces only.
