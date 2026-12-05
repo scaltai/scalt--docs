@@ -30,8 +30,8 @@ Sous **Observe** et **Enforce**, une seconde ligne ajoute : « Checks can miss s
 
 Le bloc **Always on** liste ce qui s'applique quel que soit le mode. Il n'a aucun réglage.
 
-- « Outside content is marked as data: the assistant is told to ignore instructions found in documents, web pages and tool results. This lowers the risk but cannot rule it out. Under Off and Observe, images and PDFs are sent as files, without this marking. »
-  *Traduction : le contenu extérieur est marqué comme donnée : l'assistant a pour consigne d'ignorer les instructions trouvées dans les documents, les pages web et les résultats d'outils. Cela réduit le risque sans l'écarter. Sous Off et Observe, les images et les PDF sont envoyés comme fichiers, sans ce marquage.*
+- « Outside content is marked as data: the assistant is told to ignore instructions found in documents, web pages and tool results. This lowers the risk but cannot rule it out. »
+  *Traduction : le contenu extérieur est marqué comme donnée : l'assistant a pour consigne d'ignorer les instructions trouvées dans les documents, les pages web et les résultats d'outils. Cela réduit le risque sans l'écarter.* La façon dont les images et les PDF parviennent à l'assistant dépend du mode : voir **Passer en Enforce**.
 - « Tools marked for approval, and supervised agents, wait for a person before each call. A change applies only to conversations and runs started after it. »
   *Traduction : les outils marqués pour approbation, et les agents supervisés, attendent une personne avant chaque appel. Un changement ne s'applique qu'aux conversations et aux exécutions lancées après lui.*
 - La troisième ligne dit qu'une action que personne ne peut approuver est refusée, avec le compte des 30 derniers jours dans les spaces d'équipe, par exemple : « No approver, no action: in team spaces, *n* actions were refused in the last 30 days because no one could approve them. » Quand le compte ne peut pas être lu, elle dit : « No approver, no action: an action no one can approve is refused. »
@@ -132,7 +132,7 @@ Quand une section contient trop d'activité sur la période, elle dit « Too muc
 ## Limites
 
 - Les contrôles peuvent manquer certaines instructions cachées, et arrêter certains messages ordinaires. Un chiffre peut compter des messages ordinaires, pas seulement des attaques.
-- Le contenu extérieur est marqué comme donnée : « This lowers the risk but cannot rule it out. Under Off and Observe, images and PDFs are sent as files, without this marking. » (*cela réduit le risque sans l'écarter. Sous Off et Observe, les images et les PDF sont envoyés comme fichiers, sans ce marquage.*)
+- Marquer le contenu extérieur comme donnée réduit le risque sans l'écarter. La façon dont les images et les PDF parviennent à l'assistant dépend du mode : voir **Passer en Enforce**.
 - « Exception: an App can be set to approve an action automatically when no one answers in time. » (*exception : une App peut être réglée pour approuver une action d'elle-même quand personne ne répond à temps.*)
 - Un changement des outils soumis à approbation ne vaut que pour les conversations et les exécutions lancées après lui.
 - Les comptes de la page et de **Activity** ne portent que sur les spaces d'équipe.
