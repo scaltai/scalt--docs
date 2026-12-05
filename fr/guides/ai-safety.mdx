@@ -1,0 +1,137 @@
+---
+title: "Sûreté de l'IA"
+description: "Comment votre organisation contrôle les messages à la recherche d'instructions cachées destinées à l'assistant."
+icon: "shield-halved"
+---
+
+## Introduction
+
+Les owners et admins de l'organisation règlent la sûreté de l'IA pour toute l'organisation. Dans les réglages de l'organisation, ouvrez **AI safety**. La page a deux onglets : **Settings** (réglages) et **Activity** (activité).
+
+Le réglage vaut pour chaque space : « Applies to every space of the organization. » (*s'applique à chaque space de l'organisation*).
+
+<Note>
+« Checks can miss some hidden instructions, and can stop some ordinary messages. » (*Les contrôles peuvent manquer certaines instructions cachées, et peuvent arrêter certains messages ordinaires.*) La sûreté de l'IA réduit le risque qu'un message ou un document détourne l'assistant ; elle ne peut pas l'écarter.
+</Note>
+
+## La ligne d'état
+
+En haut de **Settings**, une ligne dit le mode en vigueur. Elle décrit le mode, pas un niveau de protection.
+
+| Mode | Ce que dit la page | Traduction |
+|---|---|---|
+| **Off** | « Message checks are off. The always-on protections below still apply. » | *Les contrôles des messages sont désactivés. Les défenses toujours actives ci-dessous s'appliquent encore.* |
+| **Observe** | « Observing: messages are checked and recorded. Nothing is stopped. » | *Observation : les messages sont contrôlés et enregistrés. Rien n'est arrêté.* |
+| **Enforce** | « Enforcing: messages that look like hidden instructions to the assistant are stopped. » | *Application : les messages qui ressemblent à des instructions cachées destinées à l'assistant sont arrêtés.* |
+
+Sous **Observe** et **Enforce**, une seconde ligne ajoute : « Checks can miss some hidden instructions, and can stop some ordinary messages. »
+
+## Always on (toujours actif)
+
+Le bloc **Always on** liste ce qui s'applique quel que soit le mode. Il n'a aucun réglage.
+
+- « Outside content is marked as data: the assistant is told to ignore instructions found in documents, web pages and tool results. This lowers the risk but cannot rule it out. »
+  *Traduction : le contenu extérieur est marqué comme donnée : l'assistant a pour consigne d'ignorer les instructions trouvées dans les documents, les pages web et les résultats d'outils. Cela réduit le risque sans l'écarter.* La façon dont les images et les PDF parviennent à l'assistant dépend du mode : voir **Passer en Enforce**.
+- « Tools marked for approval, and supervised agents, wait for a person before each call. A change applies only to conversations and runs started after it. »
+  *Traduction : les outils marqués pour approbation, et les agents supervisés, attendent une personne avant chaque appel. Un changement ne s'applique qu'aux conversations et aux exécutions lancées après lui.*
+- La troisième ligne dit qu'une action que personne ne peut approuver est refusée, avec le compte des 30 derniers jours dans les spaces d'équipe, par exemple : « No approver, no action: in team spaces, *n* actions were refused in the last 30 days because no one could approve them. » Quand le compte ne peut pas être lu, elle dit : « No approver, no action: an action no one can approve is refused. »
+  *Traduction : sans approbateur, pas d'action : dans les spaces d'équipe, n actions ont été refusées ces 30 derniers jours parce que personne ne pouvait les approuver. Sans compte : une action que personne ne peut approuver est refusée.*
+- Sous ces lignes, la page cite une exception : une App peut être réglée pour approuver une action sans la réponse d'une personne.
+
+## Message checks (contrôle des messages)
+
+Sous **Message checks**, choisissez un mode et cliquez sur **Save Changes** :
+
+| Mode | Ce qu'il fait | Traduction |
+|---|---|---|
+| **Off** | « Messages are not checked. » | *Les messages ne sont pas contrôlés.* |
+| **Observe** | « Messages are checked and recorded. Nothing is stopped. » | *Les messages sont contrôlés et enregistrés. Rien n'est arrêté.* |
+| **Enforce** | « A message that looks like hidden instructions to the assistant is stopped. » | *Un message qui ressemble à des instructions cachées destinées à l'assistant est arrêté.* |
+
+Commencez par **Observe** : l'onglet **Activity** et la confirmation avant **Enforce** montrent alors ce qu'**Enforce** aurait arrêté. Passer de **Off** à **Enforce** ne montre aucun chiffre.
+
+Sous **Enforce**, quand un message est arrêté, la personne voit dans la conversation « Stopped by your organization's safety rules » (*arrêté par les règles de sûreté de votre organisation*), avec cette aide : « A message or a file in this conversation may contain hidden instructions for the assistant. Rephrase your message or remove the file. If it happens again, start a new conversation. »
+*Traduction : un message ou un fichier de cette conversation contient peut-être des instructions cachées pour l'assistant. Reformulez votre message ou retirez le fichier. Si cela se reproduit, ouvrez une nouvelle conversation.*
+
+## Coming soon (à venir)
+
+La page montre aussi des réglages qui ne sont pas encore disponibles. Chacun dit ce qu'il fera, sans valeur :
+
+- Sous **Message checks** : « Coming soon — Sets how strict message checks are. » (*règle la sévérité des contrôles des messages*) et « Coming soon — Sets what happens to a message too long to check. » (*règle ce qui arrive à un message trop long pour être contrôlé*).
+- **Actions that need approval** : « Coming soon — Holds chosen actions, such as sending an email or posting a message, until a person approves them. » (*retient les actions choisies, comme envoyer un e-mail ou publier un message, jusqu'à ce qu'une personne les approuve*).
+- **Data** : « Coming soon — Checks documents before the assistant can use them, and hides the secrets they contain. » (*contrôle les documents avant que l'assistant puisse s'en servir, et masque les secrets qu'ils contiennent*).
+
+## Passer en Enforce
+
+Quand vous choisissez **Enforce** et cliquez sur **Save Changes**, une confirmation s'ouvre : « Turn on enforcement? » (*activer l'application ?*). Ses boutons sont **Cancel** (annuler) et **Enforce**.
+
+Sous **Observe**, elle montre les chiffres depuis la date qu'elle cite :
+
+- ce qu'**Enforce** aurait arrêté dans les spaces d'équipe, par exemple : « *n* messages in team spaces would have been stopped since *date*. » (*n messages des spaces d'équipe auraient été arrêtés depuis le …*) ou « No message in team spaces would have been stopped since *date*. » (*aucun message des spaces d'équipe n'aurait été arrêté depuis le …*) ;
+- les messages envoyés quand le contrôle n'a pas pu tourner, par exemple : « Up to *n* messages were sent without a safety check since *date*: the check could not run. » (*jusqu'à n messages ont été envoyés sans contrôle de sûreté depuis le … : le contrôle n'a pas pu tourner*) ;
+- depuis combien de temps l'organisation est observée, par exemple « Observed for 6 days. » (*observé depuis 6 jours*) ;
+- quand des messages n'ont pas été contrôlés : « With enforcement on, these messages would have been stopped or held for approval. » (*avec l'application, ces messages auraient été arrêtés ou retenus pour approbation*).
+
+Elle liste ensuite **What changes with Enforce** (*ce qui change avec Enforce*) :
+
+- « Images and PDFs are no longer sent to the assistant as files: only their text is. » (*les images et les PDF ne sont plus envoyés à l'assistant comme fichiers : seul leur texte l'est*)
+- « If the check can't run, the message is stopped. » (*si le contrôle ne peut pas tourner, le message est arrêté*)
+- « The figure above may include ordinary messages, not only attacks. » (*le chiffre ci-dessus peut compter des messages ordinaires, pas seulement des attaques*)
+- « You can switch back to Observe at any time. Changes apply from the next message, within a minute, and are recorded in the audit log. » (*vous pouvez revenir à Observe à tout moment. Les changements s'appliquent dès le message suivant, en une minute au plus, et sont inscrits au journal d'audit*)
+
+Les chiffres ne portent que sur les spaces d'équipe, mais **Enforce** s'applique à chaque space de l'organisation.
+
+Si les chiffres ne peuvent pas être chargés, la confirmation dit « Couldn't load the figures. » (*impossible de charger les chiffres*) avec **Try again** (réessayer), et vous ne pouvez pas confirmer. Si les chiffres ont changé au moment où vous confirmez, la confirmation les montre de nouveau avec « The figures changed. Review them and confirm again. » (*les chiffres ont changé : relisez-les et confirmez de nouveau*).
+
+Depuis **Off**, il n'y a aucun chiffre : « AI safety is off: messages are not being checked, so there are no figures to review. Choose Observe first to see what enforcement would stop. » (*la sûreté de l'IA est désactivée : les messages ne sont pas contrôlés, il n'y a donc aucun chiffre à relire. Choisissez d'abord Observe pour voir ce que l'application arrêterait.*) La liste de ce qui change s'affiche, sans la ligne sur le chiffre.
+
+## Revenir à Observe
+
+Choisissez **Observe** sous **Message checks** et cliquez sur **Save Changes**. Aucune confirmation ne s'ouvre ; la page dit « AI safety settings saved. » (*réglages de sûreté de l'IA enregistrés*). Le changement s'applique dès le message suivant, en une minute au plus, et il est inscrit au journal d'audit. Sous **Observe**, les messages restent contrôlés et enregistrés, et rien n'est arrêté.
+
+## Activity (activité)
+
+L'onglet **Activity** montre ce que les contrôles ont fait. Seuls les owners et admins de l'organisation le voient, comme le reste de la page. Choisissez une période : **Last 7 days**, **Last 14 days** ou **Last 30 days** (7, 14 ou 30 derniers jours) ; les jours sont des jours UTC.
+
+Dès que des chiffres s'affichent, cette note les accompagne : « Team spaces only. A message checked at more than one point is counted at each. Figures can include ordinary messages, not only attacks. The count shown when you switch to Enforce counts each message once, so it can differ. »
+*Traduction : spaces d'équipe seulement. Un message contrôlé à plusieurs endroits est compté à chacun. Les chiffres peuvent compter des messages ordinaires, pas seulement des attaques. Le compte montré au passage en Enforce compte chaque message une fois : il peut donc différer.*
+
+### Les messages
+
+- Trois comptes : **Stopped** (arrêtés), **Would have been stopped** (auraient été arrêtés) et **Not checked** (non contrôlés). Sous **Observe**, rien n'est arrêté : **Would have been stopped** est ce qu'**Enforce** aurait fait.
+- **Messages per day** : « Messages stopped, would have been stopped, and not checked, per day (UTC), in team spaces. » (*messages arrêtés, qui auraient été arrêtés et non contrôlés, par jour UTC, dans les spaces d'équipe*).
+- **Messages, by checkpoint** : l'endroit du contrôle. **Message**, **Tool result** (résultat d'outil), **Assistant step** (étape de l'assistant), **Action approval** (approbation d'action) ou **Other** (autre).
+- **Not checked, by source** : ce qui n'a pas pu être contrôlé, avec **Where** (où), **Tool** (outil, « — » s'il n'y en a pas) et **Items** (éléments).
+
+### Action approvals (approbations d'actions)
+
+Une approbation d'action est la réponse d'une personne quand une action attend son accord dans une conversation.
+
+- Cinq comptes : **Requests** (demandes), **Approved** (approuvées), **Denied** (refusées), **Expired** (expirées) et **Refused: no approver** (refusées faute d'approbateur).
+- « Approved in under 2 seconds: *p*% » (*approuvées en moins de 2 secondes*), sur la période choisie (« — » si rien n'a été approuvé).
+- Une table par jour, outil et raison, avec le **Median time to answer** (délai médian de réponse).
+
+Quand beaucoup d'approbations des 7 derniers jours ont été très rapides, une alerte dit : « *p*% of approvals in the last 7 days were given in under 2 seconds. Approvals this fast may mean requests are not being read. »
+*Traduction : p % des approbations des 7 derniers jours ont été données en moins de 2 secondes. Des approbations aussi rapides peuvent signifier que les demandes ne sont pas lues.* L'alerte porte toujours sur les 7 derniers jours, quelle que soit la période affichée. Elle n'arrête rien.
+
+### Decisions (décisions)
+
+**Decisions** liste chaque décision des contrôles, de la plus récente à la plus ancienne.
+
+- Filtres : **Where**, **Check**, **Reason** et **Rule**, chacun avec **All** (tout).
+- Colonnes : **When (UTC)** (quand), **Where** (où), **Result** (résultat), **Would have been** (aurait été) et **Reason** (raison).
+- **Result** dit ce qui a été fait : **Let through** (laissé passer), **Stopped** (arrêté), **Held back** (retenu), **Sent for approval** (envoyé pour approbation), **Later actions need approval** (les actions suivantes demandent une approbation), **Approved**, **Denied** ou **Expired**.
+- **Would have been** est ce qu'**Enforce** aurait fait, pour une décision prise sous **Observe** ; sinon « — ».
+- **Check** dit ce que le contrôle a trouvé : **No issue found** (aucun problème trouvé), **Flagged** (signalé) ou **Not checked** (non contrôlé).
+- **Reason** dit pourquoi une action a été retenue ou refusée, par exemple **New tool definition** (nouvelle définition d'outil), **Too long to check** (trop long pour être contrôlé) ou **No approver** (aucun approbateur).
+- Ouvrir une décision ajoute **Check**, **Rule** (règle), **Mode** et **Size** (taille, en caractères). Une décision prise sans contrôle complet porte l'étiquette **Not fully checked** (pas entièrement contrôlé).
+
+Quand une section contient trop d'activité sur la période, elle dit « Too much activity to count over this period. Choose a shorter one. » (*trop d'activité pour compter sur cette période ; choisissez-en une plus courte*) et n'affiche aucun chiffre partiel. **Decisions** se lit page par page.
+
+## Limites
+
+- Les contrôles peuvent manquer certaines instructions cachées, et arrêter certains messages ordinaires. Un chiffre peut compter des messages ordinaires, pas seulement des attaques.
+- Marquer le contenu extérieur comme donnée réduit le risque sans l'écarter. La façon dont les images et les PDF parviennent à l'assistant dépend du mode : voir **Passer en Enforce**.
+- Une App peut être réglée pour approuver une action sans la réponse d'une personne.
+- Un changement des outils soumis à approbation ne vaut que pour les conversations et les exécutions lancées après lui.
+- Les comptes de la page et de **Activity** ne portent que sur les spaces d'équipe.
