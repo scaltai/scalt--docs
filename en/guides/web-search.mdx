@@ -10,7 +10,7 @@ The Scalter and your private assistant can search the web and read web pages by 
 
 ## A sovereign web search
 
-Web search in Scalt is sovereign in how it runs: Scalt runs the search and reads web pages itself, on servers it operates in the EU, instead of relying on an external search service. An external search provider is used only when Scalt's own search fails or finds nothing, and never with **Sovereign-EU only** (see below). Scalt's cache keeps results and pages for 24 hours at most, separately for each space. Search words, however, reach public search engines run outside the EU: see the next section.
+Web search in Scalt is sovereign in how it runs: Scalt runs the search and reads web pages itself, on servers it operates in the EU, instead of relying on an external search service. An external search provider is used only when Scalt's own search fails or finds nothing, and never with **Sovereign-EU only** (see below). Scalt's cache keeps results and pages for 24 hours at most, separately for each space. Search words, however, reach public search engines, some of them run outside the EU: see the next section.
 
 ## What reaches search engines and websites
 
@@ -20,7 +20,7 @@ To find results, Scalt sends search words to public search engines. Today: Staan
 
 If Scalt's own search fails, for example when the search engines are busy, or when a page blocks Scalt's reading, Scalt can use an external search provider. Your search words, or the page's address, then go to that provider, outside the EU. The step in the conversation then shows "via an external provider".
 
-With **Sovereign-EU only**, no external search provider is used. Search words still reach the public search engines outside the EU, as described above: Sovereign-EU only removes the external provider, not these engines. Set it in the **Allowed models** governance rule, for the organization, a space, an agent or an App; the strictest rule that applies wins. If Scalt's own search then fails, the assistant answers without the web or with fewer results, and a page that blocks Scalt stays unread. Under the rule, the app says: "Also applies to web search: with Sovereign-EU only, no external search provider is used."
+With **Sovereign-EU only**, no external search provider is used. Search words only reach Staan, as described above. Set it in the **Allowed models** governance rule, for the organization, a space, an agent or an App; the strictest rule that applies wins. If Scalt's own search then fails, the assistant answers without the web or with fewer results, and a page that blocks Scalt stays unread. Under the rule, the app says: "Also applies to web search: with Sovereign-EU only, no external search provider is used."
 
 ## Web sources in answers
 
