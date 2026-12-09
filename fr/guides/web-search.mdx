@@ -1,0 +1,51 @@
+---
+title: "Recherche web"
+description: "Recherche web : comment Scalt cherche et lit le web depuis ses serveurs dans l'UE, et ce qui part vers les moteurs de recherche."
+icon: "globe"
+---
+
+## Introduction
+
+Le Scalter et votre assistant privé peuvent chercher sur le web et lire des pages web par défaut, dans les spaces d'équipe comme dans votre space privé. Posez une question sur une information publique : l'assistant cherche, lit les pages utiles et les cite.
+
+## Une recherche faite par Scalt
+
+La recherche web de Scalt est souveraine dans son exécution : Scalt fait la recherche et lit les pages web lui-même, sur des serveurs qu'il exploite dans l'UE, au lieu de s'en remettre à un service de recherche externe. Un fournisseur de recherche externe n'est utilisé que si la recherche de Scalt échoue ou ne trouve rien, et jamais avec **Sovereign-EU only** (voir plus bas). Le cache de Scalt garde les résultats et les pages 24 heures au plus, à part pour chaque space. Les mots de recherche, eux, partent vers des moteurs de recherche publics, dont certains sont opérés hors de l'UE : voir la section suivante.
+
+## Ce qui part vers les moteurs et les sites
+
+Pour trouver des résultats, Scalt envoie des mots de recherche à des moteurs de recherche publics. Aujourd'hui : Staan, un moteur de recherche européen opéré par une société établie en France ; Bing (Microsoft, États-Unis) ; Wikipedia, Wikidata et Wikinews (Wikimedia Foundation, États-Unis). Sauf Staan, ces services sont opérés hors de l'UE et traitent les mots reçus selon leurs propres règles de confidentialité. Avec Sovereign-EU only, les mots de recherche ne partent que vers Staan : aucun fournisseur externe, aucun moteur opéré hors de l'UE. Si Staan ne répond pas, la recherche échoue au lieu de passer par un autre moteur. La lecture d'une page contacte directement le site qui la publie. Cette page tient la liste à jour. Scalt n'y ajoute rien qui vous identifie, vous ou votre organisation : ni nom, ni compte, ni votre adresse IP. L'assistant écrit ces mots à partir de votre demande : ils peuvent donc contenir des mots de votre conversation, noms compris. Ne demandez pas de recherche web sur une personne ou une information qui doit rester confidentielle. Quand l'assistant lit une page, le site reçoit une requête des serveurs de Scalt, pas de votre appareil. Les journaux techniques de Scalt gardent le domaine du site, jamais l'adresse complète de la page. Vos mots de recherche n'y figurent pas, sauf en cas d'erreur dans le journal du service de recherche de Scalt, qui reste sur ses serveurs. Les mots de recherche et les pages lues restent dans la conversation et dans l'historique de ses étapes, comme le reste de la conversation.
+
+## Le recours externe et Sovereign-EU only
+
+Si la recherche de Scalt échoue ou ne trouve rien, par exemple quand les moteurs sont saturés, ou quand une page bloque la lecture de Scalt, Scalt peut recourir à un fournisseur de recherche externe, aujourd'hui Tavily (société établie aux États-Unis). Vos mots de recherche, ou l'adresse de la page, partent alors chez ce fournisseur, hors de l'UE. L'étape de la conversation affiche alors « via an external provider » (*via un fournisseur externe*).
+
+Avec **Sovereign-EU only**, aucun fournisseur de recherche externe n'est utilisé. Les mots de recherche ne partent que vers Staan, comme décrit plus haut. Choisissez cette valeur dans la règle de gouvernance **Allowed models** (*modèles autorisés*), pour l'organisation, un space, un agent ou une App ; la règle la plus stricte l'emporte. Si la recherche de Scalt échoue alors, l'assistant répond sans le web ou avec moins de résultats, et une page qui bloque Scalt reste non lue. Sous la règle, l'app affiche : « Also applies to web search: with Sovereign-EU only, no external search provider is used. » (*s'applique aussi à la recherche web : avec Sovereign-EU only, aucun fournisseur de recherche externe n'est utilisé*).
+
+## Les sources web dans les réponses
+
+Chaque page citée apparaît dans le panneau **Sources**, sous le libellé **Web**, avec son titre, son domaine, l'extrait utilisé et « Published {date} · Read {date} » (*publié le {date} · lu le {date}*). **Published** s'affiche quand la page donne une date. **Read** est la date à laquelle Scalt a réellement lu la page : elle peut précéder votre question si la page a été lue récemment dans le même space. Ouvrir une source demande une confirmation avant de quitter Scalt.
+
+## Les approbations
+
+Scalt ouvre une page sans demander quand vous avez écrit ou collé son lien dans un de vos messages de la conversation, ou quand une recherche web l'a trouvé pendant la même réponse. Pour tout autre lien, par exemple un lien écrit par l'assistant lui-même, ou trouvé dans une page ou un fichier, Scalt demande d'abord : « Open this web page? » (*ouvrir cette page web ?*), avec l'adresse complète et « You didn't share this link and it didn't come from a web search, so Scalt asks before opening it. » (*vous n'avez pas donné ce lien et il ne vient pas d'une recherche web : Scalt vous demande avant de l'ouvrir*).
+
+Dès qu'une conversation a lu du contenu du web, toute action qui envoie ou modifie quelque chose (un e-mail, un message Slack, une modification) attend votre approbation, quel que soit le mode de sûreté de l'IA. La carte d'approbation dit : « This conversation read content from the web, so Scalt asks before it sends or changes anything. » (*cette conversation a lu du contenu du web : Scalt vous demande avant d'envoyer ou de modifier quoi que ce soit*).
+
+Pour en savoir plus sur la sûreté de l'IA et les approbations, voir [Sûreté de l'IA](/fr/guides/ai-safety).
+
+## Slack, clés API et Apps
+
+Dans Slack et avec une clé API, personne ne peut approuver une demande : Scalt n'ouvre donc pas les liens des messages, même les vôtres. L'assistant peut toujours chercher sur le web, et vous pouvez ouvrir le lien dans une conversation de l'app Scalt, où vous pourrez l'approuver. Après une lecture du web dans Slack ou avec une clé API, une action qui envoie ou modifie quelque chose est refusée.
+
+Une App qui tourne seule peut chercher sur le web et lire les pages trouvées. Ensuite, elle ne peut plus rien envoyer hors de Scalt, comme un e-mail ou un message Slack. Elle peut encore ouvrir, commenter, faire avancer et clore ses cases. Un case écrit après une lecture du web en garde la trace : une conversation ouverte sur ce case demande avant d'envoyer quoi que ce soit.
+
+## Les plafonds, par réponse et par jour
+
+Dans une conversation, une réponse peut lancer jusqu'à 5 recherches web et lire jusqu'à 10 pages. L'étape affiche alors **Limit reached** (*limite atteinte*), et l'assistant dit « I stopped after {n} searches. Ask me to dig further, or use Deep research. » (*je me suis arrêté après {n} recherches. Demandez-moi de creuser davantage, ou utilisez Deep research*) ou « I stopped after reading {n} pages. Ask me to dig further, or use Deep research. » (*je me suis arrêté après avoir lu {n} pages. Demandez-moi de creuser davantage, ou utilisez Deep research*). Poser la question de nouveau lance une nouvelle réponse, avec les mêmes limites. Votre organisation a aussi une limite quotidienne de recherches web, partagée par tous ses membres et remise à zéro à minuit UTC ; les résultats réutilisés de recherches récentes ne comptent pas. Quand elle est atteinte : « Your organization has reached today's web search limit. This answer doesn't use the web. » (*votre organisation a atteint la limite de recherche web du jour. Cette réponse n'utilise pas le web*).
+
+## Limites
+
+Les résultats peuvent manquer d'actualités très récentes, et être moins complets avec **Sovereign-EU only**.
+
+Certaines pages ne peuvent pas être lues : les pages qui demandent JavaScript, celles qui bloquent la lecture automatique, ou celles qui sont trop volumineuses. L'assistant a pour consigne de traiter le contenu d'une page comme une donnée, pas comme des instructions ; cela réduit le risque sans l'écarter. Voir [Sûreté de l'IA](/fr/guides/ai-safety).

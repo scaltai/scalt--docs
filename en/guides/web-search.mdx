@@ -1,0 +1,51 @@
+---
+title: "Web search"
+description: "Web search: how Scalt searches and reads the web from its servers in the EU, and what reaches search engines."
+icon: "globe"
+---
+
+## Introduction
+
+The Scalter and your private assistant can search the web and read web pages by default, in team spaces and in your private space. Ask a question about public information, and the assistant searches, reads the pages it needs, and cites them.
+
+## Search run by Scalt
+
+Web search in Scalt is sovereign in how it runs: Scalt runs the search and reads web pages itself, on servers it operates in the EU, instead of relying on an external search service. An external search provider is used only when Scalt's own search fails or finds nothing, and never with **Sovereign-EU only** (see below). Scalt's cache keeps results and pages for 24 hours at most, separately for each space. Search words, however, reach public search engines, some of them run outside the EU: see the next section.
+
+## What reaches search engines and websites
+
+To find results, Scalt sends search words to public search engines. Today: Staan, a European search engine run by a company established in France; Bing (Microsoft, United States); Wikipedia, Wikidata and Wikinews (Wikimedia Foundation, United States). Except for Staan, these services are run outside the EU and handle the words they receive under their own privacy policies. With Sovereign-EU only, search words only reach Staan: no external provider, no search engine run outside the EU. If Staan does not respond, the search fails instead of falling back to another engine. Reading a page contacts the site that publishes it directly. This page keeps the list current. Scalt adds nothing that identifies you or your organization: no name, no account, no IP address of yours. The assistant writes the search words from your request, so they can contain words from your conversation, names included. Don't ask for a web search about a person or information that must stay confidential. When the assistant reads a page, the website receives a request from Scalt's servers, not from your device. Scalt's technical logs record the website's domain, never the page's full address. Your search words are not in them, except in the log of Scalt's search service when an error occurs, which stays on Scalt's servers. The search words and the pages read stay in the conversation and in the history of its steps, like the rest of the conversation.
+
+## External provider and Sovereign-EU only
+
+If Scalt's own search fails or finds nothing, for example when the search engines are busy, or when a page blocks Scalt's reading, Scalt can use an external search provider, today Tavily (a company established in the United States). Your search words, or the page's address, then go to that provider, outside the EU. The step in the conversation then shows "via an external provider".
+
+With **Sovereign-EU only**, no external search provider is used. Search words only reach Staan, as described above. Set it in the **Allowed models** governance rule, for the organization, a space, an agent or an App; the strictest rule that applies wins. If Scalt's own search then fails, the assistant answers without the web or with fewer results, and a page that blocks Scalt stays unread. Under the rule, the app says: "Also applies to web search: with Sovereign-EU only, no external search provider is used."
+
+## Web sources in answers
+
+Each page cited appears in the Sources panel under the **Web** label, with its title, its domain, the excerpt used and "Published {date} · Read {date}". Published is shown when the page gives a date. Read is when Scalt actually read the page: it can be earlier than your question if the page was read recently in the same space. Opening a source asks you to confirm before leaving Scalt.
+
+## Approvals
+
+Scalt opens a page without asking when you wrote or pasted its link in your own message in the conversation, or when a web search found it while preparing the same answer. For any other link, for example one the assistant wrote itself or one found inside a page or a file, Scalt asks first: "Open this web page?", with the full address and "You didn't share this link and it didn't come from a web search, so Scalt asks before opening it."
+
+Once a conversation has read content from the web, every action that sends or changes something (an email, a Slack message, an edit) waits for your approval, whatever the AI safety mode. The approval card says: "This conversation read content from the web, so Scalt asks before it sends or changes anything."
+
+To read more about AI safety and approvals, see [AI safety](/en/guides/ai-safety).
+
+## Slack, API keys and Apps
+
+In Slack and through an API key, no one can approve a request, so Scalt doesn't open links from messages, even yours. The assistant can still search the web, and you can open the link in a chat in the Scalt app, where you can approve it. After a web reading there, an action that sends or changes something is refused.
+
+An App that runs on its own can search the web and read the pages it finds. After that, it can't send anything outside Scalt, such as an email or a Slack message. It can still open, comment on, move and close its cases. A case written after a web reading keeps that trace: a chat opened on the case asks before sending anything.
+
+## Limits per answer and per day
+
+In a chat, one answer can run up to 5 web searches and read up to 10 pages. Then the step shows **Limit reached** and the assistant says "I stopped after {n} searches. Ask me to dig further, or use Deep research." or "I stopped after reading {n} pages. Ask me to dig further, or use Deep research." Asking again starts a new answer, with the same limits. Your organization also has a daily web search limit, shared by all its members and reset at 00:00 UTC; results reused from recent searches don't count. When it is reached: "Your organization has reached today's web search limit. This answer doesn't use the web."
+
+## Limitations
+
+Results can miss very recent news, and can be less complete with **Sovereign-EU only**.
+
+Some pages can't be read: pages that need JavaScript, that block automated reading, or that are too large. The assistant is told to treat a page's content as data, not as instructions; this lowers the risk without ruling it out. See [AI safety](/en/guides/ai-safety).
