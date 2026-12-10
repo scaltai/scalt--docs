@@ -1,0 +1,48 @@
+---
+title: "Graph explorer"
+description: "Voyez les personnes, organisations et autres objets trouvés dans vos sources, et les documents qui les citent"
+icon: "diagram-project"
+---
+
+## Introduction
+
+Le Graph explorer montre les objets trouvés dans les sources du space que vous voyez, les documents qui les citent et leurs sources. Les noms de personnes y figurent. Ouvrir un document demande le droit de lire son contenu.
+
+## Où le trouver
+
+Ouvrez **Graph explorer** dans la section **Work** du menu de gauche. Il est visible de tous les membres du space.
+
+## Explorer
+
+La vue de départ montre les objets les plus cités. Cherchez par nom pour trouver un objet, puis ouvrez son nœud pour voir les documents qui le citent.
+
+- **Open document** ouvre le document si vous avez le droit d'en lire le contenu ; sinon, l'accès est refusé.
+- **Open source** ouvre la page de la source ; ses documents restent fermés si vous n'avez pas le droit d'en lire le contenu.
+
+Les objets cités dans les mêmes documents sont reliés par des lignes en pointillé. Le bouton **Cited together** de la légende affiche ou masque ces lignes ; survolez ou ciblez son aide pour lire : « Objects mentioned in the same documents you can read. Not an extracted relationship. » (en anglais dans l'app).
+
+- Ouvrez un objet pour voir sa liste **Cited together**, avec les autres objets cités avec lui. Chaque ligne indique « Cited together in N documents », ou « Cited together in at least N documents » quand le compte est un minimum.
+- Cliquez une ligne en pointillé, ou une ligne de cette liste, pour ouvrir la fiche de la paire. Elle montre les documents qui citent les deux objets, et « Showing N of M » quand la paire a plus de documents que la fiche n'en liste.
+
+**Cited together** veut dire « cités dans les mêmes documents ». Ce n'est pas une relation extraite du texte.
+
+## Schema
+
+L'onglet Schema liste les types d'objets et leurs liens, avec le nombre d'objets que vous voyez pour chaque type. Un type peut afficher 0 si vous ne pouvez voir aucun de ses objets.
+
+## Registry
+
+**Registry** : réservé aux admins et aux builders du space.
+
+## Qui voit quoi
+
+Les libellés et descriptions des types et des liens sont visibles de tous les membres du space. Ils sont écrits par vos builders ou par une App, ou repris des noms des tables et colonnes d'une source connectée, jamais du texte d'un document ni d'une valeur des données. Les objets et leurs comptes ne montrent que ce que chaque membre a le droit de voir.
+
+- Le nom d'un objet ou le titre d'un document peut apparaître même quand ce document vous reste fermé. L'ouvrir est alors refusé.
+- Deux personnes peuvent voir des comptes différents.
+- Les sources privées d'une autre personne ne sont jamais montrées.
+
+## Limites connues
+
+- Quand WebGL 2 n'est pas disponible dans votre navigateur, une liste remplace la vue graphe.
+- Les libellés de l'app sont affichés en anglais.
