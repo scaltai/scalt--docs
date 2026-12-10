@@ -1,0 +1,61 @@
+---
+title: "Connecter un client IA"
+description: "Utiliser Scalt depuis Claude, ChatGPT ou un autre client MCP : activer l'accès, se connecter avec son compte Scalt, et savoir ce que le client peut lire."
+icon: "plug"
+---
+
+## Introduction
+
+Les personnes de votre organisation peuvent utiliser Scalt depuis Claude, ChatGPT ou un autre client qui prend en charge MCP (Model Context Protocol). Chaque personne se connecte avec son propre compte Scalt, ne voit que ce qu'elle voit dans Scalt, et peut seulement lire.
+
+## Avant de commencer
+
+Un administrateur de l'organisation active l'accès :
+
+1. Ouvrez **Organisation** > **External AI clients (MCP)**.
+2. Activez **Allow access from external AI clients** (*autoriser l'accès depuis des clients IA externes*). Le réglage est désactivé par défaut.
+3. Copiez l'**adresse du serveur** (*Server address*) avec **Copy**. Vous la collerez dans le client.
+
+Si la page affiche « The server address isn't available yet. » (*l'adresse du serveur n'est pas encore disponible*), revenez plus tard : sans adresse affichée, il n'y a rien à connecter.
+
+<Warning>
+Quand l'accès est activé, ce qu'une personne lit par son client part vers le modèle qu'elle a choisi dans ce client : contenu de documents, données personnelles comprises, et structure de vos données (types d'objets validés, sources, tables, colonnes et leurs types, indicateurs). Ce modèle et son fournisseur sont extérieurs à Scalt : ils ne sont pas des sous-traitants de Scalt et peuvent traiter les données hors de l'UE. N'activez l'accès que si votre organisation autorise ces clients.
+</Warning>
+
+## Connecter Claude
+
+1. Dans Claude, ouvrez les réglages des connecteurs et ajoutez un connecteur personnalisé.
+2. Collez l'adresse du serveur copiée depuis Scalt.
+3. Claude ouvre une page de connexion Scalt. Connectez-vous avec votre compte Scalt et approuvez l'accès.
+4. Dans une conversation, activez le connecteur Scalt, puis posez une question sur vos spaces.
+
+## Connecter ChatGPT
+
+1. Dans ChatGPT, ouvrez les réglages des connecteurs et ajoutez un connecteur personnalisé (MCP).
+2. Collez l'adresse du serveur copiée depuis Scalt.
+3. ChatGPT ouvre une page de connexion Scalt. Connectez-vous avec votre compte Scalt et approuvez l'accès.
+4. Dans une conversation, activez le connecteur Scalt, puis posez une question sur vos spaces.
+
+Les noms de menus changent d'une version de ces clients à l'autre, et certaines formules n'offrent pas les connecteurs personnalisés. Consultez l'aide du client si vous ne trouvez pas l'option.
+
+## Ce que le client peut faire
+
+Le client dispose de cinq outils, tous en lecture seule :
+
+| Outil | Ce qu'il fait |
+| --- | --- |
+| `list_spaces` | Liste les spaces que la personne peut ouvrir. |
+| `search` | Cherche dans ces spaces et renvoie des passages cités. |
+| `read_document` | Lit un document que la personne peut ouvrir. |
+| `describe_ontology` | Décrit les types d'objets validés, leurs liens et les sources que la personne peut lire. Jamais une valeur. |
+| `describe_warehouse_schema` | Liste les tables d'un entrepôt lu sur place (table ou vue), ses indicateurs certifiés ou validés (clé, libellé, version), et les colonnes d'une table avec leurs types. Jamais une valeur ni une requête. |
+
+`describe_warehouse_schema` ne fonctionne que pour les entrepôts que Scalt lit avec le compte propre de la source.
+
+## Jamais exposé
+
+Jamais exposé : les valeurs des colonnes d'un entrepôt, les requêtes SQL, ni le contenu de tout ce que la personne ne peut pas lire dans Scalt.
+
+## Fermer l'accès
+
+Utilisez le même réglage : un administrateur ouvre **Organisation** > **External AI clients (MCP)** et désactive **Allow access from external AI clients**.
