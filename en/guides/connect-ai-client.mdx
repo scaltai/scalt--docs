@@ -1,0 +1,61 @@
+---
+title: "Connect an AI client"
+description: "Use Scalt from Claude, ChatGPT or another MCP client: turn on access, connect with your Scalt account, and know what the client can read."
+icon: "plug"
+---
+
+## Introduction
+
+People in your organization can use Scalt from Claude, ChatGPT or another client that supports MCP (Model Context Protocol). Each person signs in with their own Scalt account, sees only what they can see in Scalt, and can only read.
+
+## Before you start
+
+An organization admin turns the access on:
+
+1. Open **Organization** > **External AI clients**.
+2. Turn on **Allow access from external AI clients**. It is off by default.
+3. Copy the **Server address** with **Copy**. You will paste it in the client.
+
+If the page says "The server address isn't available yet.", ask again later: there is nothing to connect to until an address is shown.
+
+<Warning>
+When access is on, what a person reads through their client goes to the model they chose in that client: document content, personal data included, and the structure of your data (validated object types, sources, tables, columns and their types, indicators). That model and its provider are outside Scalt: they aren't Scalt subprocessors and may process data outside the EU. Turn this on only if your organization allows those clients.
+</Warning>
+
+## Connect Claude
+
+1. In Claude, open the connectors settings and add a custom connector.
+2. Paste the server address copied from Scalt.
+3. Claude opens a Scalt sign-in page. Sign in with your Scalt account and approve the access.
+4. In a conversation, enable the Scalt connector, then ask a question about your spaces.
+
+## Connect ChatGPT
+
+1. In ChatGPT, open the connectors settings and add a custom connector (MCP).
+2. Paste the server address copied from Scalt.
+3. ChatGPT opens a Scalt sign-in page. Sign in with your Scalt account and approve the access.
+4. In a conversation, enable the Scalt connector, then ask a question about your spaces.
+
+Menu names change from one client version to another, and some plans of these clients do not offer custom connectors. See the client's own help if you can't find the option.
+
+## What the client can do
+
+The client can use five tools, all read-only:
+
+| Tool | What it does |
+| --- | --- |
+| `list_spaces` | Lists the spaces the person can open. |
+| `search` | Searches those spaces and returns cited passages. |
+| `read_document` | Reads one document the person can open. |
+| `describe_ontology` | Describes the validated object types, their links and the sources the person can read. Never a value. |
+| `describe_warehouse_schema` | Lists the tables of a warehouse read in place (table or view), its certified or validated indicators (key, label, version), and the columns of a table with their types. Never a value or a query. |
+
+`describe_warehouse_schema` works only for warehouses that Scalt reads with the source's own account.
+
+## Never exposed
+
+Never exposed: warehouse column values, SQL queries, or the content of anything the person can't read in Scalt.
+
+## Turn the access off
+
+Use the same setting: an admin opens **Organization** > **External AI clients** and turns off **Allow access from external AI clients**.

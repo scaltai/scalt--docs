@@ -38,7 +38,8 @@
                   "en/guides/monitoring",
                   "en/guides/usage-by-person",
                   "en/guides/ai-safety",
-                  "en/guides/web-search"
+                  "en/guides/web-search",
+                  "en/guides/connect-ai-client"
                 ]
               },
               {
@@ -89,7 +90,8 @@
                   "fr/guides/scalters-factory",
                   "fr/guides/usage-by-person",
                   "fr/guides/ai-safety",
-                  "fr/guides/web-search"
+                  "fr/guides/web-search",
+                  "fr/guides/connecter-un-client-ia"
                 ]
               },
               {
