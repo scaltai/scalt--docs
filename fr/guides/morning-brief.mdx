@@ -1,6 +1,6 @@
 ---
 title: "Point du matin"
-description: "Un court résumé de votre journée, écrit chaque matin à partir des comptes que vous autorisez, dans votre space privé"
+description: "Un court résumé de votre journée, écrit une fois par jour à partir des comptes que vous autorisez, dans votre space privé"
 icon: "sun"
 ---
 
@@ -12,36 +12,39 @@ Le point du matin est un résumé facultatif de votre journée. Il est éteint p
 
 <Steps>
   <Step title="Ouvrir l'écran">
-    Ouvrez votre menu de profil, choisissez **Account**, puis **Morning brief**.
+    Ouvrez le menu de votre profil, choisissez **Account**, puis **Morning brief**.
   </Step>
   <Step title="L'allumer">
-    Activez l'interrupteur **Morning brief** dans la section **Delivery**.
+    Allumez l'interrupteur **Morning brief** dans la section **Delivery**.
   </Step>
   <Step title="Choisir l'heure">
-    Dans **Delivery time**, choisissez une heure de 5:00 AM à 12:00 PM.
+    Dans **Delivery time**, choisissez une heure de 5 h à midi.
   </Step>
   <Step title="Choisir où il arrive">
-    Dans **Deliver to**, **Scalt app** est disponible. **Email** et **Slack** sont affichés comme Coming soon.
+    Dans **Deliver to**, **Scalt app** est disponible. **Email** et **Slack** portent la mention **Coming soon** (bientôt disponible).
   </Step>
 </Steps>
 
-L'heure est celle de votre fuseau horaire, tel que votre navigateur l'indique, s'il s'agit de l'heure d'Europe centrale, de l'heure de l'Est (États-Unis), de l'heure du Pacifique (États-Unis) ou du temps universel coordonné (UTC). Dans tout autre fuseau, votre point du matin est réglé sur UTC, et l'écran l'indique sous l'heure.
+L'heure est celle de votre fuseau horaire, tel que votre navigateur l'indique, si votre navigateur est réglé sur le fuseau de la France métropolitaine, de New York ou de Los Angeles, ou sur le temps universel coordonné (UTC). Dans tout autre fuseau, même s'il affiche la même heure, votre point du matin est réglé sur UTC, et l'écran l'indique sous l'heure.
 
 ## Autoriser vos comptes
 
-Votre point du matin ne lit que les comptes que vous autorisez, dans **Allowed accounts**. Trois sont disponibles : **OneDrive**, **Outlook** et **Outlook Calendar**.
+Parmi vos comptes connectés, votre point du matin ne lit que ceux que vous autorisez, dans **Allowed accounts**. Trois sont disponibles : **OneDrive**, **Outlook** et **Outlook Calendar**.
 
-- Connectez d'abord le compte, dans **Account** > **Connections**. Tant qu'il ne l'est pas, l'écran affiche « Connect your OneDrive account first. » (ou le compte concerné).
-- L'admin de votre organisation doit avoir activé le connecteur. Sinon, l'écran affiche « Your admin turned off Outlook. » (ou le connecteur concerné).
-- Chaque compte a son propre interrupteur **Allow**, par exemple **Allow Outlook**. Il s'exécute avec votre propre compte et ne fait que le lire.
+- Allumez d'abord le point du matin. Tant qu'il est éteint, vous ne pouvez autoriser aucun compte.
+- Connectez d'abord le compte, dans **Account** > **Connections**. Tant qu'il ne l'est pas, l'écran affiche « Connect your OneDrive account first. » (connectez d'abord votre compte OneDrive), ou le compte concerné.
+- L'admin de votre organisation doit avoir activé le connecteur. Sinon, l'écran affiche « Your admin turned off Outlook. » (votre admin a désactivé Outlook), ou le connecteur concerné.
+- Chaque compte a son propre interrupteur, par exemple **Allow Outlook** (autoriser Outlook). Votre point lit ce compte avec votre propre accès, et ne fait que le lire.
 - Éteignez un interrupteur à tout moment : votre point cesse de lire ce compte dès son étape suivante. Les points déjà écrits restent dans votre space privé.
 - Le point du matin ne fait aucune recherche sur le web. Pour chercher en ligne, demandez-le à Scalter dans une conversation.
 
 Avant d'autoriser un compte, lisez la notice de l'écran. [Comment le point du matin utilise vos données](/fr/guides/morning-brief#your-data) la cite avec sa traduction, et dit ce que le point lit et qui le voit.
 
-Chaque point se termine par les comptes utilisés et un lien pour les gérer. L'écran est en anglais :
+Chaque point se termine par les comptes que vous avez autorisés et un lien pour les gérer. Ce pied de page est en anglais :
 
 > Allowed accounts: Outlook (alice@contoso.com) · Manage
+>
+> *Comptes autorisés : Outlook (alice@contoso.com) · Gérer*
 
 Si un admin a désactivé un connecteur alors que vous l'aviez autorisé, le pied de page l'indique :
 
@@ -51,8 +54,8 @@ Si un admin a désactivé un connecteur alors que vous l'aviez autorisé, le pie
 
 ## Mettre en pause ou éteindre le point du matin
 
-- **Pause** : choisissez une date dans **Pause until**, puis **Pause Brief**. La pause dure jusqu'à 90 jours. Votre point reprend le jour choisi, à votre heure d'envoi, et l'écran affiche « Paused until … ». Vous pouvez aussi choisir **Resume Brief** plus tôt. La pause garde les comptes que vous avez autorisés.
-- **Éteindre** : désactivez **Morning brief** et confirmez avec **Turn Off Brief**. Éteindre le point retire aussi les comptes que vous aviez autorisés. Vous les choisirez de nouveau si vous le rallumez.
+- **Pause** : choisissez une date dans **Pause until**, puis **Pause Brief**. La pause dure jusqu'à 90 jours. Votre point reprend le jour choisi, à votre heure d'envoi. D'ici là, l'écran affiche « Paused until » (en pause jusqu'au), suivi de ce jour et de l'heure de reprise. Pour reprendre plus tôt, choisissez **Resume Brief**. La pause garde les comptes que vous avez autorisés.
+- **Éteindre** : éteignez l'interrupteur **Morning brief**, puis confirmez avec **Turn Off Brief**. Éteindre le point retire aussi les comptes que vous aviez autorisés. Vous les choisirez de nouveau si vous le rallumez.
 
 ## Comment le point du matin utilise vos données {#your-data}
 
