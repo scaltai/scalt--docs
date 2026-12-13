@@ -1,0 +1,112 @@
+---
+title: "Point du matin"
+description: "Un court résumé de votre journée, écrit chaque matin à partir des comptes que vous autorisez, dans votre space privé"
+icon: "sun"
+---
+
+## Introduction
+
+Le point du matin est un résumé facultatif de votre journée. Il est éteint par défaut. Quand vous l'allumez, votre Scalter privé lit une fois par jour, pendant votre absence, les comptes que vous autorisez, et écrit un court point que vous seul voyez, dans votre space privé. Il ne fait que lire : il n'envoie rien et ne modifie rien.
+
+## Allumer le point du matin
+
+<Steps>
+  <Step title="Ouvrir l'écran">
+    Ouvrez votre menu de profil, choisissez **Account**, puis **Morning brief**.
+  </Step>
+  <Step title="L'allumer">
+    Activez l'interrupteur **Morning brief** dans la section **Delivery**.
+  </Step>
+  <Step title="Choisir l'heure">
+    Dans **Delivery time**, choisissez une heure de 5:00 AM à 12:00 PM.
+  </Step>
+  <Step title="Choisir où il arrive">
+    Dans **Deliver to**, **Scalt app** est disponible. **Email** et **Slack** sont affichés comme Coming soon.
+  </Step>
+</Steps>
+
+L'heure est celle de votre fuseau horaire, tel que votre navigateur l'indique, s'il s'agit de l'heure d'Europe centrale, de l'heure de l'Est (États-Unis), de l'heure du Pacifique (États-Unis) ou du temps universel coordonné (UTC). Dans tout autre fuseau, votre point du matin est réglé sur UTC, et l'écran l'indique sous l'heure.
+
+## Autoriser vos comptes
+
+Votre point du matin ne lit que les comptes que vous autorisez, dans **Allowed accounts**. Trois sont disponibles : **OneDrive**, **Outlook** et **Outlook Calendar**.
+
+- Connectez d'abord le compte, dans **Account** > **Connections**. Tant qu'il ne l'est pas, l'écran affiche « Connect your OneDrive account first. » (ou le compte concerné).
+- L'admin de votre organisation doit avoir activé le connecteur. Sinon, l'écran affiche « Your admin turned off Outlook. » (ou le connecteur concerné).
+- Chaque compte a son propre interrupteur **Allow**, par exemple **Allow Outlook**. Il s'exécute avec votre propre compte et ne fait que le lire.
+- Éteignez un interrupteur à tout moment : votre point cesse de lire ce compte dès son étape suivante. Les points déjà écrits restent dans votre space privé.
+- Le point du matin ne fait aucune recherche sur le web. Pour chercher en ligne, demandez-le à Scalter dans une conversation.
+
+Avant d'autoriser un compte, lisez la notice de l'écran. [Comment le point du matin utilise vos données](/fr/guides/morning-brief#your-data) la cite avec sa traduction, et dit ce que le point lit et qui le voit.
+
+Chaque point se termine par les comptes utilisés et un lien pour les gérer. L'écran est en anglais :
+
+> Allowed accounts: Outlook (alice@contoso.com) · Manage
+
+Si un admin a désactivé un connecteur alors que vous l'aviez autorisé, le pied de page l'indique :
+
+> Allowed accounts: Outlook (alice@contoso.com, turned off by your admin) · Manage
+>
+> *Comptes autorisés : Outlook (alice@contoso.com, désactivé par votre admin) · Gérer*
+
+## Mettre en pause ou éteindre le point du matin
+
+- **Pause** : choisissez une date dans **Pause until**, puis **Pause Brief**. La pause dure jusqu'à 90 jours. Votre point reprend le jour choisi, à votre heure d'envoi, et l'écran affiche « Paused until … ». Vous pouvez aussi choisir **Resume Brief** plus tôt. La pause garde les comptes que vous avez autorisés.
+- **Éteindre** : désactivez **Morning brief** et confirmez avec **Turn Off Brief**. Éteindre le point retire aussi les comptes que vous aviez autorisés. Vous les choisirez de nouveau si vous le rallumez.
+
+## Comment le point du matin utilise vos données {#your-data}
+
+Avant que vous n'autorisiez un compte, l'écran **Morning brief** affiche cette notice, en anglais :
+
+> **Morning brief** — optional, off by default.
+>
+> When it's on, your private Scalter reads the accounts you allow below once a day, while you're away, and writes a summary that only you can see, in your private space. It only reads: it never sends, changes or deletes anything.
+>
+> Your admins don't see your brief or which accounts it reads. Emails you receive can contain information about other people; it is used only to write your brief.
+>
+> You can stop any account, or the whole brief, here at any time. It stops from the next step. Not using it changes nothing else in Scalt.
+>
+> Your organization is responsible for this processing; Scalt processes it on its behalf.
+>
+> *Traduction : Point du matin — facultatif, éteint par défaut.*
+>
+> *Quand il est allumé, votre Scalter privé lit une fois par jour, pendant votre absence, les comptes que vous autorisez ci-dessous, et écrit dans votre space privé un résumé que personne d'autre que vous ne voit. Il ne fait que lire : il n'envoie, ne modifie et ne supprime jamais rien.*
+>
+> *Vos admins ne voient ni votre point ni les comptes qu'il lit. Les e-mails que vous recevez peuvent contenir des informations sur d'autres personnes ; elles ne servent qu'à écrire votre point.*
+>
+> *Vous pouvez arrêter un compte, ou tout le point, ici, à tout moment. L'arrêt vaut dès l'étape suivante. Ne pas l'utiliser ne change rien d'autre dans Scalt.*
+>
+> *Votre organisation est responsable de ce traitement ; Scalt le réalise pour son compte.*
+
+La notice se termine par un lien vers cette section.
+
+### Ce qu'il lit
+
+- Les comptes que vous autorisez, et seulement tant qu'ils le sont : OneDrive, Outlook et Outlook Calendar.
+- Pour choisir ce qui compte, ce que votre Scalter privé peut déjà lire pour vous, dont ce qu'il retient de vous.
+- Les e-mails et les fichiers que vous recevez peuvent contenir des informations sur d'autres personnes. Scalter ne s'en sert que pour écrire votre point.
+
+### Ce qu'il ne fait pas
+
+- Il ne fait que lire : il n'envoie, ne modifie et ne supprime jamais rien dans vos comptes.
+- Le point du matin ne fait aucune recherche sur le web. Pour chercher en ligne, demandez-le à Scalter dans une conversation.
+- Votre point peut proposer un suivi. Rien n'est programmé tant que vous ne l'avez pas confirmé. Ce suivi ne fait aucune recherche sur le web. Pour chercher en ligne, demandez-le à Scalter dans une conversation.
+- Écrire votre point n'ajoute rien à la mémoire de Scalter. Dans une conversation, vous pouvez toujours demander à Scalter de retenir un élément du point.
+
+### Qui le voit
+
+- Personne d'autre que vous ne voit votre point, dans votre space privé.
+- Vos admins ne voient ni votre point, ni vos réglages du point du matin, ni les comptes que vous autorisez. Ils peuvent voir quand chacune de vos connexions personnelles a servi pour la dernière fois, par votre point ou dans une conversation, mais jamais ce qui a été lu.
+- Comme tout usage de Scalt, votre point compte dans l'usage en jetons de votre organisation, qui ne le nomme jamais.
+- Pour écrire votre point, Scalter envoie ce qu'il lit au modèle d'IA configuré pour Scalter dans votre organisation.
+- Votre point est écrit par une IA et peut contenir des erreurs. Vérifiez ce qui compte dans la source.
+
+### Arrêter, mettre en pause, ce qui reste
+
+- Arrêter un compte, ou éteindre le point, prend effet dès l'étape suivante du point.
+- La pause garde les comptes que vous avez autorisés ; éteindre le point les retire.
+- Les points déjà écrits restent dans votre space privé.
+
+### Qui est responsable
+
+Votre organisation est responsable de ce traitement (responsable du traitement au sens du RGPD) et en choisit la base légale. Scalt traite les données pour son compte et sur ses instructions (en tant que sous-traitant). Pour demander l'accès à vos données ou leur effacement, points passés compris, ou pour toute question, adressez-vous à votre organisation : Scalt l'aide à répondre.
