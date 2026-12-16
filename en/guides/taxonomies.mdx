@@ -1,0 +1,21 @@
+---
+title: "Taxonomies"
+description: "Your organization's shared lists of sectors and locations, how terms are classified automatically, and where the data comes from"
+icon: "tags"
+---
+
+Taxonomies are your organization's shared lists of sectors and locations, used to classify the terms found in your documents. Anyone can propose an entry; organization admins and the owner review proposals, decide the doubtful cases and can undo any automatic classification.
+
+## Automatic classification
+
+Scalt files a term from your documents (a place, a sector) in your taxonomy on its own when a reference list recognizes it unambiguously. Each automatic classification is marked as such, with its method and date, in the app and in the API. An administrator can undo it. Doubtful cases and new sub-sectors always wait for a human decision. Your organization's terms serve only your organization: they do not feed Scalt's shared lists or another organization's classification, and Scalt trains no model on them.
+
+A term seen only in restricted sources is never filed without a human action.
+
+## Sources and licenses {#sources-and-licenses}
+
+Places (cities and regions): GeoNames geographical database ([geonames.org](https://www.geonames.org/)), under the CC BY 4.0 license ([creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/)). Scalt keeps a subset (places, French and English names) and links it to its taxonomies. This data is provided "as is", without warranty of accuracy, timeliness or completeness.
+
+Demonyms (such as "Parisian" or "French"), set aside rather than filed as places: Wikidata (CC0).
+
+The third-party data listed here remains subject to its original license, which prevails over our terms for that data.
