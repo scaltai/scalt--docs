@@ -40,3 +40,16 @@ Tout agent qui travaille dans le space sans abonnement à des sources lit le Doc
 ### Citations
 
 Quand une réponse cite un Doc, cliquer sur la citation l'ouvre, si vous avez accès à ce Doc.
+
+## Demander à un assistant dans un commentaire
+
+Dans un Doc d'équipe, tapez @ dans un commentaire et choisissez un assistant. Il répond dans le fil et peut modifier le Doc.
+
+- Il agit avec les droits de la personne qui l'a mentionné et ne voit que ce qu'elle voit.
+- Il lit le passage commenté, le Doc et les derniers commentaires du fil, y compris ceux des autres membres.
+- Avant l'envoi du fil au modèle, les noms des auteurs sont remplacés par des libellés (par exemple requester, member_1, member_2). Les noms écrits dans le texte d'un commentaire partent tels quels, de même que les noms des personnes que vous mentionnez avec @ dans le commentaire qui appelle l'assistant.
+- Le fil est envoyé au fournisseur du modèle choisi pour l'assistant. Il n'est pas copié pour l'assistant : il est relu à chaque demande, et un commentaire modifié ou supprimé est lu tel qu'il est maintenant. Le fournisseur traite chaque demande selon ses conditions avec votre organisation ou avec Scalt, qui peuvent lui permettre de garder les demandes un temps (lutte contre les abus, cache). La réponse de l'assistant, qui peut citer le fil, est enregistrée avec le fil.
+- Sa réponse est marquée IA et signée « \{assistant\}, for \{personne\} ». Chaque modification est enregistrée comme une version du Doc, que l'on peut restaurer.
+- Indisponible dans les Docs privés, et dans un Doc qui a un lien public.
+
+Si votre organisation utilise les assistants dans les commentaires, informez les membres que les commentaires des Docs d'équipe peuvent être lus par un assistant IA, qui peut aussi modifier le Doc, quand un membre le mentionne.

@@ -40,3 +40,16 @@ Any agent working in the space without source subscriptions reads the Doc: the S
 ### Citations
 
 When an answer quotes a Doc, clicking the citation opens it, as long as you have access to that Doc.
+
+## Ask an assistant in a comment
+
+In a team Doc, type @ in a comment and pick an assistant. It answers in the thread, and it can edit the Doc.
+
+- It works with the rights of the person who mentioned it, and sees only what that person can see.
+- It reads the commented passage, the Doc and the latest comments of the thread, including those written by other members.
+- Before the thread is sent to the model, the authors' names are replaced by labels (for example requester, member_1, member_2). Names written in the text of a comment are sent as written, and so are the names of the people you mention with @ in the comment that calls the assistant.
+- The thread is sent to the provider of the model set for the assistant. It is not copied for the assistant: it is read again at each request, so a comment you edit or delete is read as it is now. The provider handles each request under its terms with your organization or with Scalt, which may let it keep requests for a time (abuse monitoring, caching). The assistant's reply, which may quote the thread, is stored with the thread.
+- Its reply is marked AI and signed "\{assistant\}, for \{person\}". Each change it makes is saved as a version of the Doc, which you can restore.
+- Not available in private Docs, nor in a Doc that has a public link.
+
+If your organization uses assistants in comments, tell the members that comments in team Docs can be read by an AI assistant, which can also edit the Doc, when a member mentions it.
