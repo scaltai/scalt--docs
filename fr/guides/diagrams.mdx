@@ -1,0 +1,80 @@
+---
+title: "Schémas"
+description: "Dessinez et modifiez des schémas dans un space, seul ou en équipe"
+icon: "shapes"
+---
+
+## Introduction
+
+Un schéma est un dessin que vous pouvez modifier : formes, flèches, textes et images. Chaque schéma vit dans un space. Il est soit **privé** (vous seul pouvez l'ouvrir), soit **partagé avec le space** (tout le space peut l'ouvrir et le modifier).
+
+Vos schémas sont dans la **Library** du space, sous **Diagrams**, à côté de vos [Docs](/fr/guides/docs).
+
+## Créer un schéma
+
+### Partir d'une page vide
+
+Il faut au moins le rôle membre dans le space.
+
+<Steps>
+  <Step title="Ouvrir la Library">
+    Dans le menu du space, choisissez **Library**.
+  </Step>
+  <Step title="Créer le schéma">
+    Choisissez **New diagram**. Un schéma vide s'ouvre en plein écran. Il reste privé tant que vous ne le partagez pas.
+  </Step>
+</Steps>
+
+### Partir d'une réponse du chat
+
+Quand un assistant dessine un schéma dans sa réponse, vous pouvez en faire un schéma à vous. Le bouton se trouve sous le dessin :
+
+- **Edit as diagram**, sous un organigramme ou un diagramme de séquence Mermaid. Le bouton n'apparaît pas sous les autres types de diagrammes Mermaid, ni sous un organigramme qui contient des sous-graphes.
+- **Open as diagram**, sous les autres schémas dessinés par un assistant.
+
+Choisissez le space, puis **Create diagram**. Le nouveau schéma est privé et s'ouvre à côté du chat.
+
+## Modifier un schéma
+
+Scalt enregistre vos changements au fil du travail. Le haut du schéma affiche **Saving…**, puis **Saved**.
+
+### Si quelqu'un l'a changé entre-temps
+
+Quand le schéma a changé depuis que vous l'avez ouvert, Scalt arrête d'enregistrer et vous prévient. Choisissez **Reload** pour voir la dernière version. Vos changements non enregistrés sont alors perdus. Pour en garder une image, choisissez d'abord **Download PNG**.
+
+### Le mettre à jour depuis le chat
+
+Gardez le schéma ouvert à côté du chat et demandez-en un nouveau à l'assistant. Sous le nouveau dessin, **Update diagram** remplace le contenu du schéma ouvert. Si le schéma a été modifié entre-temps, Scalt vous demande de confirmer.
+
+Le bouton n'apparaît que pour un schéma ouvert depuis la même conversation, et disparaît une fois la page rechargée. Il n'existe pas sous un diagramme Mermaid.
+
+## Ajouter des images
+
+Prenez l'outil **Insert image**, ou collez ou déposez une image sur le schéma.
+
+- **Formats** : PNG, JPEG et WebP.
+- **Taille** : moins de 20 Mo par image.
+- **Nombre** : jusqu'à 50 images par schéma.
+
+Une grande image peut être réduite. Une image animée devient fixe.
+
+<Warning>
+  Recadrer une image n'en retire rien : toute personne qui peut ouvrir le schéma peut voir l'image entière. Pour retirer une partie d'une image, remplacez-la par une image déjà recadrée.
+</Warning>
+
+## Revenir à une version précédente
+
+Ouvrez **Versions** en haut du schéma et choisissez une version pour en voir l'aperçu. Pour la rétablir, choisissez **Restore**, puis confirmez. Elle remplace le schéma pour toutes les personnes qui peuvent l'ouvrir. La version actuelle reste dans la liste.
+
+## Partager un schéma
+
+Choisissez **Share** en haut du schéma, puis qui peut le voir :
+
+- **Only me** : seul le propriétaire du schéma peut l'ouvrir.
+- **Everyone in the space** : les membres du space peuvent l'ouvrir et le modifier. Ils voient aussi ses images et ses versions.
+
+**Share** apparaît pour le propriétaire du schéma. Si le schéma est partagé avec le space, les admins du space l'ont aussi. Un schéma n'a pas de lien externe.
+
+## Exporter un schéma
+
+Choisissez **Download PNG** en haut du schéma. Le fichier montre tout le schéma, images comprises.
