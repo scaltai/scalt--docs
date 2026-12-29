@@ -1,151 +1,31 @@
 ---
-title: "Bienvenue sur Scalt"
-description: "Amplifiez votre croissance avec des Agents IA Intelligents"
+title: "Vos premiers pas avec Scalt"
+description: "Retrouvez l’espace de votre équipe et démarrez une conversation avec un assistant."
 ---
 
-<img
-  className="block dark:hidden"
-  src="/images/hero-light.png"
-  alt="Scalt Hero Light"
-/>
-<img
-  className="hidden dark:block"
-  src="/images/hero-dark.png"
-  alt="Scalt Hero Dark"
-/>
-
-## Qu'est-ce que Scalt ?
-
-Scalt est une plateforme d'**Agents IA as a Service** qui vous permet d'automatiser vos processus métier avec des agents intelligents spécialisés, que nous appelons **Scalters**.
-
-Simple comme une conversation. Puissant comme du code.
+Vous avez reçu une invitation ? Après connexion, ouvrez **My work** et choisissez l’espace de votre équipe
+sous **Your spaces**.
 
 <CardGroup cols={2}>
-  <Card
-    title="Démarrage rapide"
-    icon="rocket"
-    href="/quickstart"
-  >
-    Créez votre premier agent en quelques minutes
+  <Card title="Démarrer une conversation" icon="comments" href="/fr/quickstart">
+    Choisissez un assistant et demandez-lui de rédiger une réponse à partir d’un exemple fictif.
   </Card>
-  <Card
-    title="Gestion de projets"
-    icon="folder"
-    href="/fr/guides/projects"
-  >
-    Organisez vos agents et automatisations
-  </Card>
-  <Card
-    title="Assistant Scalt"
-    icon="wand-magic-sparkles"
-    href="/fr/guides/create-agent"
-  >
-    Créez des agents avec un simple prompt
-  </Card>
-  <Card
-    title="Lancer des tâches"
-    icon="play"
-    href="/fr/guides/run-tasks"
-  >
-    Exécutez ou planifiez vos automatisations
+  <Card title="Choisir ou créer un espace" icon="folder" href="/fr/guides/projects">
+    Repérez l’espace de votre équipe ou vérifiez si vous pouvez en créer un pour une nouvelle équipe.
   </Card>
 </CardGroup>
 
-## Comment ça marche ?
+## Besoin d’aide ?
 
-<Steps>
-  <Step title="Décrivez votre besoin">
-    Exprimez simplement ce que vous voulez automatiser avec l'Assistant Scalt
-  </Step>
-  <Step title="Configurez votre Agent">
-    Connectez vos outils, APIs et documents
-  </Step>
-  <Step title="Testez dans le Playground">
-    Vérifiez le comportement de votre Scalter avant le déploiement
-  </Step>
-  <Step title="Lancez l'automatisation">
-    Exécutez ou planifiez vos tâches avec vos Scalters
-  </Step>
-</Steps>
+Si l’espace ou l’assistant manque, demandez à la personne qui vous a invité de vérifier votre accès.
 
-## Fonctionnalités principales
+Pour un problème technique, écrivez à [support@scalt.ai](mailto:support@scalt.ai).
+Décrivez l’étape qui vous bloque sans inclure de données personnelles ou professionnelles.
 
-<CardGroup cols={3}>
-  <Card
-    title="Data-driven"
-    icon="chart-line"
-  >
-    Transformez vos données brutes en insights actionnables pour des décisions plus intelligentes
-  </Card>
-  <Card
-    title="Croissance efficace"
-    icon="arrow-trend-up"
-  >
-    Travaillez plus intelligemment, pas plus dur. Obtenez des résultats plus rapides avec l'efficacité de l'IA
-  </Card>
-  <Card
-    title="Orchestration d'agents"
-    icon="network-wired"
-  >
-    Rationalisez les tâches répétitives et gardez votre business en pilote automatique
-  </Card>
-  <Card
-    title="Assistant Scalt"
-    icon="robot"
-  >
-    Créez des agents simplement en décrivant ce que vous voulez automatiser
-  </Card>
-  <Card
-    title="Connecteurs d'outils et d'API"
-    icon="plug"
-  >
-    Intégrez vos outils préférés et vos API en quelques clics
-  </Card>
-  <Card
-    title="Planification de tâches"
-    icon="calendar-clock"
-  >
-    Programmez vos automatisations pour qu'elles s'exécutent au moment optimal
-  </Card>
-</CardGroup>
-
-## À venir
-
-<CardGroup cols={2}>
-  <Card
-    title="Scalt Factory"
-    icon="store"
-    href="/fr/guides/coming-soon"
-  >
-    Marketplace d'agents spécialisés prêts à l'emploi
-  </Card>
-</CardGroup>
-
-## Sécurité et conformité
-
-<Note>
-  **Protection des données** : Scalt n'entraîne aucun modèle sur vos données. Les données de chaque organisation sont isolées des autres.
-</Note>
-
-<Icon icon="flag-checkered" iconType="solid" /> Conçu en France  
-<Icon icon="shield-check" iconType="solid" /> RGPD : DPA et registre des traitements  
-<Icon icon="lock" iconType="solid" /> Connexions chiffrées (HTTPS)
-
-### Sécurité de l'IA
+## Sécurité de l'IA
 
 Scalt déploie un safety gateway, hébergé sur l'infrastructure de Scalt, pour détecter les tentatives d'injection de prompt. Pour l'injection de prompt, les owners et admins de l'organisation choisissent comment les messages sont contrôlés, sous **Message checks** dans la page **AI safety** : **Off** (les messages ne sont pas contrôlés), **Observe** (les messages sont contrôlés et enregistrés ; rien n'est arrêté) ou **Enforce** (un message qui ressemble à des instructions cachées destinées à l'assistant est arrêté). Voir [Sûreté de l'IA](/fr/guides/ai-safety). Sa détection des injections de prompt repose sur [Llama Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M), un modèle de classification publié par Meta.
 
 <Info>
   **Built with Llama.** Llama Prompt Guard 2 est distribué sous la Llama 4 Community License, avec la mention suivante : « Llama 4 is licensed under the Llama 4 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved. » Consultez la [Llama 4 Community License](https://www.llama.com/llama4/license/) et la [politique d'utilisation acceptable de Llama 4](https://www.llama.com/llama4/use-policy/).
 </Info>
-
-## Prêt à commencer ?
-
-<Card
-  title="Créez votre premier agent"
-  icon="play"
-  href="/quickstart"
-  horizontal
->
-  Suivez notre guide de démarrage rapide en 5 minutes
-</Card>
