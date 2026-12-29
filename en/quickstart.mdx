@@ -1,213 +1,34 @@
 ---
-title: "Quick Start"
-description: "Create your first Scalt agent in 5 minutes"
+title: "Start a chat"
+description: "Ask an assistant in your team’s space to draft a reply to a customer."
 ---
 
-## Introduction
+Use a fictional scenario for this exercise. You don’t need customer data or a connected source.
 
-Welcome to Scalt! This guide will walk you through creating your first intelligent agent in just a few minutes.
+## Find your team
 
-<Note>
-  **Prerequisites**: You must have a Scalt account. If not, [join the private beta](https://scalt.ai).
-</Note>
+1. Sign in to [Scalt](https://app.scalt.ai). If you land in your private chat with Scalter, open **My work**.
+2. In **My work**, under **Your spaces**, select the space named by the person who invited you.
+3. On **Home**, check the space name under **Space** in the sidebar.
 
-## Step 1: Create your project
+## Choose an assistant
 
-Projects allow you to organize your agents and automations by business domain.
+In the message box, open the menu with the `@` button. Under **Assistants → starts a chat**, select an available assistant.
 
-<Steps>
-  <Step title="Access the dashboard">
-    Log in to your [Scalt dashboard](https://app.scalt.ai)
-  </Step>
-  <Step title="Create a new project">
-    Click **"New project"** and give it a descriptive name (e.g., "Marketing Automation" or "Customer Support")
-  </Step>
-  <Step title="Configure settings">
-    Set basic parameters: name, description, and tags
-  </Step>
-</Steps>
+If the space or assistant is missing, ask the person who invited you to check your access. The [guide to spaces](/en/guides/projects) can help you find your team.
 
-<Tip>
-  Organize your projects by department or use case to facilitate agent management.
-</Tip>
+## Ask for a draft
 
-## Step 2: Create your first agent with Scalt Assistant
+Copy this request into the message box.
 
-Scalt Assistant allows you to create agents simply by describing what you want to automate.
-
-<Steps>
-  <Step title="Open Scalt Assistant">
-    In your project, click **"Assistant"** tab in the left sidebar
-  </Step>
-  <Step title="Describe your need">
-    Simply express what you want to automate, for example:
-    
-    ```
-    "Create an agent that monitors my emails, identifies urgent customer 
-    requests and automatically creates tickets in our support system"
-    ```
-  </Step>
-  <Step title="Assistant generates your agent">
-    Scalt Assistant analyzes your request and automatically generates:
-    - The agent configuration
-    - Ask you to add the necessary tools
-    - Ask you to add the necessary documents
-    - Ask you to add the necessary instructions
-  </Step>
-</Steps>
-
-<CodeGroup>
-
-```text Simple prompt example
-Create an agent that analyzes my daily sales and sends me a summary every morning
-```
-
-```text Advanced prompt example
-Create an agent that:
-1. Retrieves new leads from HubSpot
-2. Enriches data with LinkedIn
-3. Scores leads according to our criteria
-4. Sends the best leads to the sales team via Slack
-```
-
-</CodeGroup>
-
-## Step 3: Configure your agent
-
-Once your agent is created, customize it according to your needs.
-
-<AccordionGroup>
-  <Accordion icon="plug" title="Connect your tools">
-    Add necessary integrations:
-    - **Tools**: Connect your favorite applications
-    - **APIs**: Integrate your custom APIs by adding a MCP connector
-  </Accordion>
-  
-  <Accordion icon="sliders" title="Adjust settings">
-    Customize your agent's behavior:
-    - **AI Model**: Choose between GPT-4, Claude, Mistral...
-    - **Temperature**: Adjust response creativity
-  </Accordion>
-  
-  <Accordion icon="book" title="Enrich the knowledge base">
-    Give context to your agent:
-    - **Instructions**: Define specific instructions for your agent
-    - **Documents**: Upload knowledge files for your agent (PDF, Word, Excel)
-  </Accordion>
-</AccordionGroup>
-
-## Step 4: Test in the Playground
-
-Before deploying, test your agent in a secure environment.
-
-<Steps>
-  <Step title="Simulate scenarios">
-    Test different use cases to verify your agent's behavior
-  </Step>
-  <Step title="Analyze results">
-    Examine tool calls, and generated responses
-  </Step>
-  <Step title="Iterate if necessary">
-    Adjust the configuration until you get the desired behavior
-  </Step>
-</Steps>
-
-<Warning>
-  **Important**: Always test your agent in the Playground before deploying to production to avoid costly errors.
-</Warning>
-
-## Step 5: Launch your agent
-
-Once satisfied with testing, deploy your agent.
-
-<Tabs>
-  <Tab title="Immediate execution">
-    To launch a task immediately:
-    
-    1. Click **"Execute now"**
-    2. Provide input parameters if necessary
-    3. Follow real-time execution
-    4. Check results once completed
-  </Tab>
-  
-  <Tab title="Scheduled execution">
-    To schedule recurring execution:
-    
-    1. Click **"Schedule"**
-    2. Define a task name and task instructions
-    3. Choose frequency (daily, weekly, monthly)
-    4. Set start time
-    5. Enable scheduling
-  </Tab>
-</Tabs>
-
-## Monitor your agent's execution
-
-Once your agent is running, monitor its performance.
-
-<CardGroup cols={3}>
-  <Card title="Real-time logs" icon="scroll">
-    Visualize your agent's actions live
-  </Card>
-  <Card title="Execution history" icon="clock-rotate-left">
-    Access all past executions
-  </Card>
-  <Card title="Metrics" icon="chart-simple">
-    Analyze performance and cost
-  </Card>
-</CardGroup>
-
-## Next steps
-
-Congratulations! You've created and deployed your first Scalt agent. 🎉
-
-<CardGroup cols={2}>
-  <Card
-    title="Edit your agent"
-    icon="pen-to-square"
-    href="/en/guides/edit-agent"
-  >
-    Learn to modify and improve your existing agents
-  </Card>
-  <Card
-    title="Project management"
-    icon="folder-tree"
-    href="/en/guides/projects"
-  >
-    Effectively organize your agents and teams
-  </Card>
-  <Card
-    title="Agent orchestration"
-    icon="network-wired"
-    href="/en/guides/coming-soon"
-  >
-    Create collaborating agent teams (coming soon)
-  </Card>
-  <Card
-    title="Scalt Factory"
-    icon="store"
-    href="/en/guides/coming-soon"
-  >
-    Explore the specialized agent marketplace (coming soon)
-  </Card>
-</CardGroup>
-
-## Need help?
-
-<Card
-  title="Scalt Support"
-  icon="life-ring"
-  href="https://scalt.ai/contact"
-  horizontal
->
-  Our team is here to support you. Contact us via chat or email.
-</Card>
+> The delivery has moved from Tuesday to Thursday. Draft a two-sentence reply to the customer without sending it.
 
 <Note>
-  **Additional resources**:
-  - [Use case examples](https://scalt.ai/blog)
-  - [API Documentation](/en/api-reference/introduction)
-  - [Scalt Community](https://community.scalt.ai)
+  Before you click or press Enter, check the assistant’s name and look for the **Start chat** button.
+  **Send** may open a private chat with Scalter. **Create case** creates a case.
+  If you see either button, reopen the `@` menu and select the assistant again.
 </Note>
 
+Click **Start chat**. If read-only mode prevents you from starting a chat, contact an organization admin.
 
+Review the draft in the chat. Does it use two sentences and clearly state that delivery is now due on **Thursday**? If the date is unclear, ask the assistant to specify the new day. Keep the draft in the chat.
