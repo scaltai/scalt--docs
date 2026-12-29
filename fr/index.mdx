@@ -121,17 +121,7 @@ Simple comme une conversation. Puissant comme du code.
   </Card>
 </CardGroup>
 
-## Sécurité et conformité
-
-<Note>
-  **Protection des données** : Scalt n'entraîne aucun modèle sur vos données. Les données de chaque organisation sont isolées des autres.
-</Note>
-
-<Icon icon="flag-checkered" iconType="solid" /> Conçu en France  
-<Icon icon="shield-check" iconType="solid" /> RGPD : DPA et registre des traitements  
-<Icon icon="lock" iconType="solid" /> Connexions chiffrées (HTTPS)
-
-### Sécurité de l'IA
+## Sécurité de l'IA
 
 Scalt déploie un safety gateway, hébergé sur l'infrastructure de Scalt, pour détecter les tentatives d'injection de prompt. Pour l'injection de prompt, les owners et admins de l'organisation choisissent comment les messages sont contrôlés, sous **Message checks** dans la page **AI safety** : **Off** (les messages ne sont pas contrôlés), **Observe** (les messages sont contrôlés et enregistrés ; rien n'est arrêté) ou **Enforce** (un message qui ressemble à des instructions cachées destinées à l'assistant est arrêté). Voir [Sûreté de l'IA](/fr/guides/ai-safety). Sa détection des injections de prompt repose sur [Llama Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M), un modèle de classification publié par Meta.
 
