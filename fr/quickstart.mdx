@@ -1,211 +1,34 @@
 ---
-title: "Démarrage rapide"
-description: "Créez votre premier agent Scalt en 5 minutes"
+title: "Démarrer une conversation"
+description: "Demandez à un assistant de votre équipe de rédiger un brouillon de réponse à un client."
 ---
 
-## Introduction
+Pour cet essai, utilisez une situation fictive. Vous n’avez besoin ni de données client ni d’une source connectée.
 
-Bienvenue dans Scalt ! Ce guide vous accompagne dans la création de votre premier agent intelligent en quelques minutes seulement.
+## Retrouver votre équipe
 
-<Note>
-  **Prérequis** : Vous devez avoir un compte Scalt. Si ce n'est pas encore le cas, [rejoignez la beta privée](https://scalt.ai).
-</Note>
+1. Connectez-vous à [Scalt](https://app.scalt.ai). Si vous arrivez dans votre conversation privée avec Scalter, ouvrez **My work**.
+2. Dans **My work**, sous **Your spaces**, sélectionnez l’espace indiqué par la personne qui vous a invité.
+3. Sur **Home**, vérifiez le nom de l’espace sous **Space** dans la barre latérale.
 
-## Étape 1 : Créez votre projet
+## Choisir un assistant
 
-Les projets vous permettent d'organiser vos agents et automatisations par domaine métier.
+Dans la zone de message, ouvrez le menu avec le bouton `@`. Sous **Assistants → starts a chat**, sélectionnez un assistant disponible.
 
-<Steps>
-  <Step title="Accédez au tableau de bord">
-    Connectez-vous à votre [tableau de bord Scalt](https://app.scalt.ai)
-  </Step>
-  <Step title="Créez un nouveau projet">
-    Cliquez sur **"Nouveau projet"** et donnez-lui un nom descriptif (par exemple : "Marketing Automation" ou "Support Client")
-  </Step>
-  <Step title="Configurez les paramètres">
-    Définissez les paramètres de base : nom, description, et tags
-  </Step>
-</Steps>
+Si l’espace ou l’assistant manque, demandez à la personne qui vous a invité de vérifier votre accès. Le [guide des espaces](/fr/guides/projects) vous aide à retrouver votre équipe.
 
-<Tip>
-  Organisez vos projets par département ou cas d'usage pour faciliter la gestion de vos agents.
-</Tip>
+## Demander un brouillon
 
-## Étape 2 : Créez votre premier agent avec l'Assistant Scalt
+Copiez cette demande dans la zone de message.
 
-L'Assistant Scalt vous permet de créer des agents simplement en décrivant ce que vous voulez automatiser.
-
-<Steps>
-  <Step title="Ouvrez l'Assistant Scalt">
-    Dans votre projet, cliquez sur l'onglet **"Assistant"** dans la barre latérale gauche
-  </Step>
-  <Step title="Décrivez votre besoin">
-    Exprimez simplement ce que vous voulez automatiser, par exemple :
-    
-    ```
-    "Créer un agent qui surveille mes emails, identifie les demandes clients 
-    urgentes et crée automatiquement des tickets dans notre système de support"
-    ```
-  </Step>
-  <Step title="L'Assistant génère votre agent">
-    L'Assistant Scalt analyse votre demande et génère automatiquement :
-    - La configuration de l'agent
-    - Vous demande d'ajouter les outils nécessaires
-    - Vous demande d'ajouter les documents nécessaires
-    - Vous demande d'ajouter les instructions nécessaires
-  </Step>
-</Steps>
-
-<CodeGroup>
-
-```text Exemple de prompt simple
-Créer un agent qui analyse mes ventes quotidiennes et m'envoie un résumé chaque matin
-```
-
-```text Exemple de prompt avancé
-Créer un agent qui :
-1. Récupère les nouveaux leads depuis HubSpot
-2. Enrichit les données avec LinkedIn
-3. Score les leads selon nos critères
-4. Envoie les meilleurs leads à l'équipe commerciale via Slack
-```
-
-</CodeGroup>
-
-## Étape 3 : Configurez votre agent
-
-Une fois votre agent créé, personnalisez-le selon vos besoins.
-
-<AccordionGroup>
-  <Accordion icon="plug" title="Connectez vos outils">
-    Ajoutez les intégrations nécessaires :
-    - **Outils** : Connectez vos applications préférées
-    - **APIs** : Intégrez vos APIs personnalisées en ajoutant un connecteur MCP
-  </Accordion>
-  
-  <Accordion icon="sliders" title="Ajustez les paramètres">
-    Personnalisez le comportement de votre agent :
-    - **Modèle IA** : Choisissez entre GPT-4, Claude, Mistral...
-    - **Température** : Ajustez la créativité des réponses
-  </Accordion>
-  
-  <Accordion icon="book" title="Enrichissez la base de connaissances">
-    Donnez du contexte à votre agent :
-    - **Instructions** : Définissez des instructions spécifiques pour votre agent
-    - **Documents** : Uploadez des fichiers de connaissance pour votre agent (PDF, Word, Excel)
-  </Accordion>
-</AccordionGroup>
-
-## Étape 4 : Testez dans le Playground
-
-Avant de déployer, testez votre agent dans un environnement sécurisé.
-
-<Steps>
-  <Step title="Simulez des scénarios">
-    Testez différents cas d'usage pour vérifier le comportement de votre agent
-  </Step>
-  <Step title="Analysez les résultats">
-    Examinez les appels d'outils et les réponses générées
-  </Step>
-  <Step title="Itérez si nécessaire">
-    Ajustez la configuration jusqu'à obtenir le comportement souhaité
-  </Step>
-</Steps>
-
-<Warning>
-  **Important** : Testez toujours votre agent dans le Playground avant de le déployer en production pour éviter les erreurs coûteuses.
-</Warning>
-
-## Étape 5 : Lancez votre agent
-
-Une fois satisfait des tests, déployez votre agent.
-
-<Tabs>
-  <Tab title="Exécution immédiate">
-    Pour lancer une tâche immédiatement :
-    
-    1. Cliquez sur **"Exécuter maintenant"**
-    2. Fournissez les paramètres d'entrée si nécessaire
-    3. Suivez l'exécution en temps réel
-    4. Consultez les résultats une fois terminé
-  </Tab>
-  
-  <Tab title="Exécution planifiée">
-    Pour planifier une exécution récurrente :
-    
-    1. Cliquez sur **"Planifier"**
-    2. Définissez un nom de tâche et des instructions
-    3. Choisissez la fréquence (quotidien, hebdomadaire, mensuel)
-    4. Définissez l'heure de début
-    5. Activez la planification
-  </Tab>
-</Tabs>
-
-## Suivez l'exécution de votre agent
-
-Une fois votre agent lancé, surveillez ses performances.
-
-<CardGroup cols={3}>
-  <Card title="Logs en temps réel" icon="scroll">
-    Visualisez les actions de votre agent en direct
-  </Card>
-  <Card title="Historique d'exécution" icon="clock-rotate-left">
-    Accédez à toutes les exécutions passées
-  </Card>
-  <Card title="Métriques" icon="chart-simple">
-    Analysez les performances et le coût
-  </Card>
-</CardGroup>
-
-## Prochaines étapes
-
-Félicitations ! Vous avez créé et déployé votre premier agent Scalt. 🎉
-
-<CardGroup cols={2}>
-  <Card
-    title="Éditez votre agent"
-    icon="pen-to-square"
-    href="/fr/guides/edit-agent"
-  >
-    Apprenez à modifier et améliorer vos agents existants
-  </Card>
-  <Card
-    title="Gestion de projets"
-    icon="folder-tree"
-    href="/fr/guides/projects"
-  >
-    Organisez efficacement vos agents et équipes
-  </Card>
-  <Card
-    title="Orchestration d'agents"
-    icon="network-wired"
-    href="/fr/guides/coming-soon"
-  >
-    Créez des équipes d'agents qui collaborent (bientôt disponible)
-  </Card>
-  <Card
-    title="Scalt Factory"
-    icon="store"
-    href="/fr/guides/coming-soon"
-  >
-    Explorez le marketplace d'agents spécialisés (bientôt disponible)
-  </Card>
-</CardGroup>
-
-## Besoin d'aide ?
-
-<Card
-  title="Support Scalt"
-  icon="life-ring"
-  href="https://scalt.ai/contact"
-  horizontal
->
-  Notre équipe est là pour vous accompagner. Contactez-nous via le chat ou par email.
-</Card>
+> La livraison passe de mardi à jeudi. Rédige une réponse client en deux phrases, sans l’envoyer.
 
 <Note>
-  **Ressources supplémentaires** :
-  - [Exemples de cas d'usage](https://scalt.ai/blog)
-  - [Documentation API](/api-reference/introduction)
-  - [Communauté Scalt](https://community.scalt.ai)
+  Avant de cliquer ou d’appuyer sur Entrée, vérifiez le nom de l’assistant et le bouton **Start chat**.
+  **Send** peut ouvrir une conversation privée avec Scalter. **Create case** crée un dossier.
+  Si l’un de ces boutons apparaît, rouvrez le menu `@` et sélectionnez à nouveau l’assistant.
 </Note>
+
+Cliquez sur **Start chat**. Si la lecture seule bloque la conversation, contactez un administrateur de votre organisation.
+
+Relisez le brouillon dans la conversation. Le texte tient-il en deux phrases et annonce-t-il clairement la livraison pour **jeudi** ? Si la date reste ambiguë, demandez à l’assistant de préciser le nouveau jour. Pour cet essai, gardez le brouillon dans la conversation.
