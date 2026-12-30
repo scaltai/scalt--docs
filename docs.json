@@ -42,6 +42,7 @@
                   "en/guides/usage-by-person",
                   "en/guides/ai-safety",
                   "en/guides/web-search",
+                  "en/guides/embedding-model",
                   "en/guides/connect-ai-client"
                 ]
               },
@@ -97,6 +98,7 @@
                   "fr/guides/usage-by-person",
                   "fr/guides/ai-safety",
                   "fr/guides/web-search",
+                  "fr/guides/embedding-model",
                   "fr/guides/connecter-un-client-ia"
                 ]
               },

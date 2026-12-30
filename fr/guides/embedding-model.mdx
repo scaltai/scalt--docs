@@ -1,0 +1,44 @@
+---
+title: "Modèle d'embedding"
+description: "Le modèle qui indexe le contenu de votre organisation pour la recherche : où il se choisit, ce qui part chez un fournisseur, et pourquoi le choix est figé."
+icon: "magnifying-glass"
+---
+
+## Introduction
+
+Le modèle d'embedding indexe votre contenu pour la recherche. Scalt s'en sert pour faire un index des documents, des données de vos sources, de la mémoire des conversations et des descriptions d'outils, et pour rapprocher de cet index les recherches de vos agents. Un seul modèle sert à tous les spaces et à toutes les sources de l'organisation.
+
+Les administrateurs de l'organisation le choisissent. Dans les réglages de votre organisation, ouvrez **Models** (*modèles*), puis la section **Embedding**.
+
+## Les options
+
+La section propose deux sortes de modèles d'embedding :
+
+- **Fournis par Scalt.** Ces modèles traitent votre contenu dans le cadre du contrat de votre organisation avec Scalt. Chaque option dit qui la fournit et, quand Scalt peut le confirmer, où elle est servie.
+- **Du fournisseur de votre organisation.** Ils utilisent la clé de votre organisation chez un fournisseur autorisé par la politique de votre organisation, par exemple OpenAI. L'app affiche : « Uses your organization's {Provider} key. Your content and your agents' searches are sent to {Provider}, under your organization's agreement with {Provider}. Billed by {Provider}. » (*utilise la clé {Provider} de votre organisation. Votre contenu et les recherches de vos agents sont envoyés à {Provider}, dans le cadre du contrat de votre organisation avec {Provider}. Facturé par {Provider}*).
+
+Quand vous choisissez un modèle du fournisseur de votre organisation, une fenêtre liste ce qui partira chez le fournisseur, avant tout enregistrement. Pour enregistrer, un administrateur coche une case qui demande à Scalt, au nom de l'organisation, d'envoyer ce contenu et ces recherches au fournisseur. Le choix est enregistré au nom de cet administrateur, avec sa date.
+
+Si le fournisseur refuse la clé de votre organisation, la recherche se fait par mots-clés seulement et le nouveau contenu n'est pas indexé, jusqu'à ce que la clé soit corrigée. Vérifiez la clé dans **Provider keys** (*clés des fournisseurs*).
+
+## Le choix est figé après le premier contenu
+
+Vous pouvez changer de modèle jusqu'à ce que votre organisation indexe son premier contenu : un document d'une source, ou une conversation gardée pour le rappel. Ensuite, seul Scalt peut le changer. Contactez Scalt pour préparer ce changement.
+
+L'index est construit à partir de votre contenu par le modèle choisi, et il ne fonctionne qu'avec ce modèle. Scalt garde l'index, avec le texte dont il est tiré. L'index est gardé sous les mêmes règles d'isolement et d'accès que le contenu dont il vient.
+
+## Où un fournisseur traite votre contenu
+
+Scalt appelle le service mondial du fournisseur. Une option de résidence des données dans l'UE, réglée sur le compte de votre organisation chez le fournisseur, ne s'applique donc pas à ce que Scalt envoie.
+
+Pour OpenAI, l'app affiche : « May be processed outside the EU, including in the United States. » (*peut être traité hors de l'UE, y compris aux États-Unis*). Le Data Processing Addendum d'OpenAI (en vigueur le 1er janvier 2026, lu le 30 décembre 2026) prévoit des transferts hors de l'Espace économique européen, y compris vers les États-Unis.
+
+Ce que le fournisseur garde, pendant combien de temps, et s'il peut utiliser votre contenu pour entraîner ses modèles relèvent du contrat de votre organisation avec lui. Lu le 30 décembre 2026, le guide « Your data » d'OpenAI indique que les données envoyées à son API ne servent pas à entraîner ses modèles, sauf si le client l'accepte expressément, et que les journaux de surveillance des abus sont gardés par défaut 30 jours au plus. Ces termes relèvent du contrat de votre organisation avec OpenAI, et ils peuvent changer. Le contenu envoyé au fournisseur reste sous ce contrat : Scalt ne peut pas l'y supprimer.
+
+## Sovereign-EU only
+
+Avec **Sovereign-EU only**, le modèle d'embedding de votre organisation doit être servi dans l'UE. Un modèle du fournisseur de votre organisation qui peut traiter le contenu hors de l'UE ne peut pas être choisi tant que la règle s'applique, et la règle ne peut pas être posée tant qu'un tel modèle est utilisé. Voir [Recherche web](/fr/guides/web-search).
+
+## Données personnelles et responsabilité
+
+Quand votre organisation choisit un modèle d'embedding de son propre fournisseur, Scalt envoie à ce fournisseur le contenu que votre organisation indexe et les recherches de vos agents, sans masquer ni retirer les données personnelles. Ce choix relève de la responsabilité de votre organisation : en tant que responsable du traitement, elle décide si ce contenu peut partir chez ce fournisseur, sous son propre contrat avec lui, et elle en informe les personnes concernées. Les modèles d'embedding fournis par Scalt traitent ce contenu dans le cadre du contrat de votre organisation avec Scalt.
