@@ -1,0 +1,42 @@
+---
+title: "Embedding model"
+description: "The model that indexes your organization's content for search: where it is chosen, what reaches a provider, and why the choice is fixed."
+icon: "magnifying-glass"
+---
+
+## Introduction
+
+The embedding model indexes your content for search. Scalt uses it to turn documents, data from your sources, conversation memory and tool descriptions into an index, and to match your agents' searches against it. One model serves every space and every source of the organization.
+
+Organization admins choose it. In your organization settings, open **Models**, then the **Embedding** section.
+
+## The options
+
+The section offers two kinds of embedding models:
+
+- **Provided by Scalt.** These models process your content under your organization's agreement with Scalt. Each option says who provides it and, when Scalt can confirm it, where it is served.
+- **From your organization's provider.** These use your organization's own key with a provider allowed in your organization's policy, for example OpenAI. The app says: "Uses your organization's {Provider} key. Your content and your agents' searches are sent to {Provider}, under your organization's agreement with {Provider}. Billed by {Provider}."
+
+When you choose a model from your organization's provider, a window lists what will be sent to the provider before anything is saved. To save, an admin ticks a box that asks Scalt, on behalf of the organization, to send this content and these searches to the provider. The choice is recorded under that admin's name, with its date.
+
+## The choice is fixed after the first content
+
+You can change the model until your organization indexes its first content: a document from a source, or a conversation saved for recall. After that, only Scalt can change it. Contact Scalt to plan this change.
+
+The index is built from your content by the model you chose, and it works only with that model. Scalt keeps the index, together with the text it was built from. The index follows the same rules as the content it comes from.
+
+## Where a provider processes your content
+
+Scalt calls the provider's global service. An EU data residency option set on your organization's account with the provider therefore doesn't apply to what Scalt sends.
+
+For OpenAI, the app says: "May be processed outside the EU, including in the United States." OpenAI's Data Processing Addendum (effective January 1, 2026, read on December 20, 2026) provides for transfers outside the European Economic Area, including to the United States.
+
+What the provider keeps, for how long, and whether it may use your content to train its models depend on your organization's agreement with the provider. As read on December 20, 2026, OpenAI's "Your data" guide says that data sent to its API is not used to train its models, and that abuse monitoring logs are kept for up to 30 days. These terms belong to your organization's agreement with OpenAI, and they can change. Content sent to the provider stays under that agreement: Scalt can't delete it there.
+
+## Sovereign-EU only
+
+With **Sovereign-EU only**, your organization's embedding model must be served in the EU. A model from your organization's provider that may process content outside the EU can't be chosen while the rule applies, and the rule can't be set while such a model is in use. See [Web search](/en/guides/web-search).
+
+## Personal data and responsibility
+
+When your organization chooses an embedding model from its own provider, Scalt sends that provider the content your organization indexes and your agents' searches without masking or removing personal data. Your organization is responsible for this choice: as the controller of this data, it decides whether this content may go to that provider, under its own agreement with that provider, and it informs the people concerned. Embedding models provided by Scalt process this content under your organization's agreement with Scalt.
