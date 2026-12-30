@@ -19,19 +19,21 @@ La section propose deux sortes de modèles d'embedding :
 
 Quand vous choisissez un modèle du fournisseur de votre organisation, une fenêtre liste ce qui partira chez le fournisseur, avant tout enregistrement. Pour enregistrer, un administrateur coche une case qui demande à Scalt, au nom de l'organisation, d'envoyer ce contenu et ces recherches au fournisseur. Le choix est enregistré au nom de cet administrateur, avec sa date.
 
+Si le fournisseur refuse la clé de votre organisation, la recherche se fait par mots-clés seulement et le nouveau contenu n'est pas indexé, jusqu'à ce que la clé soit corrigée. Vérifiez la clé dans **Provider keys** (*clés des fournisseurs*).
+
 ## Le choix est figé après le premier contenu
 
 Vous pouvez changer de modèle jusqu'à ce que votre organisation indexe son premier contenu : un document d'une source, ou une conversation gardée pour le rappel. Ensuite, seul Scalt peut le changer. Contactez Scalt pour préparer ce changement.
 
-L'index est construit à partir de votre contenu par le modèle choisi, et il ne fonctionne qu'avec ce modèle. Scalt garde l'index, avec le texte dont il est tiré. L'index suit les mêmes règles que le contenu dont il vient.
+L'index est construit à partir de votre contenu par le modèle choisi, et il ne fonctionne qu'avec ce modèle. Scalt garde l'index, avec le texte dont il est tiré. L'index est gardé sous les mêmes règles d'isolement et d'accès que le contenu dont il vient.
 
 ## Où un fournisseur traite votre contenu
 
 Scalt appelle le service mondial du fournisseur. Une option de résidence des données dans l'UE, réglée sur le compte de votre organisation chez le fournisseur, ne s'applique donc pas à ce que Scalt envoie.
 
-Pour OpenAI, l'app affiche : « May be processed outside the EU, including in the United States. » (*peut être traité hors de l'UE, y compris aux États-Unis*). Le Data Processing Addendum d'OpenAI (en vigueur le 1er janvier 2026, lu le 20 décembre 2026) prévoit des transferts hors de l'Espace économique européen, y compris vers les États-Unis.
+Pour OpenAI, l'app affiche : « May be processed outside the EU, including in the United States. » (*peut être traité hors de l'UE, y compris aux États-Unis*). Le Data Processing Addendum d'OpenAI (en vigueur le 1er janvier 2026, lu le 30 décembre 2026) prévoit des transferts hors de l'Espace économique européen, y compris vers les États-Unis.
 
-Ce que le fournisseur garde, pendant combien de temps, et s'il peut utiliser votre contenu pour entraîner ses modèles relèvent du contrat de votre organisation avec lui. Lu le 20 décembre 2026, le guide « Your data » d'OpenAI indique que les données envoyées à son API ne servent pas à entraîner ses modèles, et que les journaux de surveillance des abus sont gardés 30 jours au plus. Ces termes relèvent du contrat de votre organisation avec OpenAI, et ils peuvent changer. Le contenu envoyé au fournisseur reste sous ce contrat : Scalt ne peut pas l'y supprimer.
+Ce que le fournisseur garde, pendant combien de temps, et s'il peut utiliser votre contenu pour entraîner ses modèles relèvent du contrat de votre organisation avec lui. Lu le 30 décembre 2026, le guide « Your data » d'OpenAI indique que les données envoyées à son API ne servent pas à entraîner ses modèles, sauf si le client l'accepte expressément, et que les journaux de surveillance des abus sont gardés par défaut 30 jours au plus. Ces termes relèvent du contrat de votre organisation avec OpenAI, et ils peuvent changer. Le contenu envoyé au fournisseur reste sous ce contrat : Scalt ne peut pas l'y supprimer.
 
 ## Sovereign-EU only
 

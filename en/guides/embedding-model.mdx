@@ -19,19 +19,21 @@ The section offers two kinds of embedding models:
 
 When you choose a model from your organization's provider, a window lists what will be sent to the provider before anything is saved. To save, an admin ticks a box that asks Scalt, on behalf of the organization, to send this content and these searches to the provider. The choice is recorded under that admin's name, with its date.
 
+If the provider refuses your organization's key, search uses keywords only and new content isn't indexed until the key is fixed. Check the key in **Provider keys**.
+
 ## The choice is fixed after the first content
 
 You can change the model until your organization indexes its first content: a document from a source, or a conversation saved for recall. After that, only Scalt can change it. Contact Scalt to plan this change.
 
-The index is built from your content by the model you chose, and it works only with that model. Scalt keeps the index, together with the text it was built from. The index follows the same rules as the content it comes from.
+The index is built from your content by the model you chose, and it works only with that model. Scalt keeps the index, together with the text it was built from. The index is kept under the same isolation and access rules as the content it comes from.
 
 ## Where a provider processes your content
 
 Scalt calls the provider's global service. An EU data residency option set on your organization's account with the provider therefore doesn't apply to what Scalt sends.
 
-For OpenAI, the app says: "May be processed outside the EU, including in the United States." OpenAI's Data Processing Addendum (effective January 1, 2026, read on December 20, 2026) provides for transfers outside the European Economic Area, including to the United States.
+For OpenAI, the app says: "May be processed outside the EU, including in the United States." OpenAI's Data Processing Addendum (effective January 1, 2026, read on December 30, 2026) provides for transfers outside the European Economic Area, including to the United States.
 
-What the provider keeps, for how long, and whether it may use your content to train its models depend on your organization's agreement with the provider. As read on December 20, 2026, OpenAI's "Your data" guide says that data sent to its API is not used to train its models, and that abuse monitoring logs are kept for up to 30 days. These terms belong to your organization's agreement with OpenAI, and they can change. Content sent to the provider stays under that agreement: Scalt can't delete it there.
+What the provider keeps, for how long, and whether it may use your content to train its models depend on your organization's agreement with the provider. As read on December 30, 2026, OpenAI's "Your data" guide says that data sent to its API is not used to train its models unless the customer explicitly opts in, and that abuse monitoring logs are kept by default for up to 30 days. These terms belong to your organization's agreement with OpenAI, and they can change. Content sent to the provider stays under that agreement: Scalt can't delete it there.
 
 ## Sovereign-EU only
 
